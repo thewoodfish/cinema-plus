@@ -1,0 +1,11 @@
+# Dependencies
+demo/node_modules/
+
+# Build output
+demo/dist/
+
+# Claude Code memory
+.claude/
+
+# macOS
+.DS_Store

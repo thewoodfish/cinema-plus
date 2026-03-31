@@ -1,0 +1,3481 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2487.5">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 4.0px 0.0px; font: 8.0px Arial; color: #141e48; -webkit-text-stroke: #141e48}
+    p.p2 {margin: 0.0px 0.0px 30.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
+    p.p3 {margin: 0.0px 0.0px 4.0px 0.0px; text-align: center; font: 36.0px Arial; color: #141e48; -webkit-text-stroke: #141e48}
+    p.p4 {margin: 0.0px 0.0px 8.0px 0.0px; text-align: center; font: 18.0px Arial; color: #bb9027; -webkit-text-stroke: #bb9027}
+    p.p5 {margin: 0.0px 0.0px 5.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
+    p.p6 {margin: 0.0px 0.0px 2.0px 0.0px; text-align: center; font: 13.0px Arial; color: #3a4355; -webkit-text-stroke: #3a4355}
+    p.p7 {margin: 0.0px 0.0px 15.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
+    p.p8 {margin: 0.0px 0.0px 0.0px 0.0px; font: 9.0px Arial; color: #ffffff; -webkit-text-stroke: #ffffff}
+    p.p9 {margin: 0.0px 0.0px 0.0px 0.0px; font: 9.0px Arial; color: #222938; -webkit-text-stroke: #222938}
+    p.p10 {margin: 0.0px 0.0px 20.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
+    p.p11 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 9.0px Arial; color: #3a4355; -webkit-text-stroke: #3a4355}
+    p.p12 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000; min-height: 14.0px}
+    p.p13 {margin: 0.0px 0.0px 8.0px 0.0px; font: 14.0px Arial; color: #141e48; -webkit-text-stroke: #141e48}
+    p.p14 {margin: 0.0px 0.0px 4.0px 0.0px; font: 10.0px Arial; color: #222938; -webkit-text-stroke: #222938}
+    p.p15 {margin: 0.0px 0.0px 6.0px 0.0px; font: 12.0px Arial; color: #141e48; -webkit-text-stroke: #141e48}
+    p.p16 {margin: 0.0px 0.0px 6.0px 18.0px; text-indent: -18.0px; font: 10.0px Arial; color: #141e48; -webkit-text-stroke: #141e48}
+    p.p17 {margin: 0.0px 0.0px 0.0px 0.0px; font: 10.0px Arial; color: #222938; -webkit-text-stroke: #222938}
+    p.p18 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 9.0px Arial; color: #ffffff; -webkit-text-stroke: #ffffff}
+    p.p19 {margin: 0.0px 0.0px 4.0px 0.0px; font: 11.0px Arial; color: #3a4355; -webkit-text-stroke: #3a4355}
+    p.p20 {margin: 0.0px 0.0px 10.0px 0.0px; text-align: center; font: 9.0px Arial; color: #141e48; -webkit-text-stroke: #141e48}
+    p.p21 {margin: 0.0px 0.0px 0.0px 0.0px; font: 8.0px Arial; color: #3a4355; -webkit-text-stroke: #3a4355}
+    span.s1 {font-kerning: none}
+    span.s2 {font: 12.0px Times; font-kerning: none; color: #000000; -webkit-text-stroke: 0px #000000}
+    span.s3 {font-kerning: none; color: #3a4355; -webkit-text-stroke: 0px #3a4355}
+    table.t1 {border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; border-collapse: collapse}
+    td.td1 {width: 91.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td2 {width: 188.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td3 {width: 188.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td4 {width: 83.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td5 {width: 213.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td6 {width: 80.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td7 {width: 83.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td8 {width: 213.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td9 {width: 80.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td10 {width: 83.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td11 {width: 213.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td12 {width: 80.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td13 {width: 61.5px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td14 {width: 306.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td15 {width: 61.5px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td16 {width: 306.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td17 {width: 61.5px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td18 {width: 306.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td19 {width: 113.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td20 {width: 188.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td21 {width: 131.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td22 {width: 113.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td23 {width: 131.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td24 {width: 113.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td25 {width: 131.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td26 {width: 178.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td27 {width: 88.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td28 {width: 66.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td29 {width: 178.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td30 {width: 88.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td31 {width: 66.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td32 {width: 178.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td33 {width: 88.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td34 {width: 66.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td35 {width: 204.8px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td36 {width: 223.1px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td37 {width: 204.8px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td38 {width: 223.1px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td39 {width: 204.8px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td40 {width: 223.1px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td41 {width: 212.2px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td42 {width: 48.6px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td43 {width: 212.2px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td44 {width: 48.6px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td45 {width: 212.2px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td46 {width: 48.6px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td47 {width: 104.5px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td48 {width: 104.5px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td49 {width: 104.5px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td50 {width: 82.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td51 {width: 82.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td52 {width: 82.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td53 {width: 99.7px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td54 {width: 99.7px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td55 {width: 99.7px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td56 {width: 128.7px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td57 {width: 128.7px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td58 {width: 128.7px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td59 {width: 127.5px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td60 {width: 106.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td61 {width: 127.5px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td62 {width: 106.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td63 {width: 127.5px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td64 {width: 106.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td65 {width: 100.2px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td66 {width: 78.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td67 {width: 52.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td68 {width: 111.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td69 {width: 100.2px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td70 {width: 78.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td71 {width: 52.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td72 {width: 111.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td73 {width: 100.2px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td74 {width: 78.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td75 {width: 52.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td76 {width: 111.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td77 {width: 79.5px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td78 {width: 79.5px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td79 {width: 79.5px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td80 {width: 93.5px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td81 {width: 65.8px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td82 {width: 93.5px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td83 {width: 65.8px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td84 {width: 93.5px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td85 {width: 65.8px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td86 {width: 81.8px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td87 {width: 81.8px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td88 {width: 81.8px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td89 {width: 81.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td90 {width: 42.5px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td91 {width: 81.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td92 {width: 42.5px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td93 {width: 81.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td94 {width: 42.5px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td95 {width: 117.4px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td96 {width: 128.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td97 {width: 166.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td98 {width: 117.4px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td99 {width: 128.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td100 {width: 166.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td101 {width: 117.4px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td102 {width: 128.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td103 {width: 166.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td104 {width: 107.5px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td105 {width: 138.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td106 {width: 156.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td107 {width: 107.5px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td108 {width: 138.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td109 {width: 156.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td110 {width: 107.5px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td111 {width: 138.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td112 {width: 156.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td113 {width: 125.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td114 {width: 68.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td115 {width: 55.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td116 {width: 125.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td117 {width: 68.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td118 {width: 55.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td119 {width: 125.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td120 {width: 68.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td121 {width: 55.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td122 {width: 116.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td123 {width: 116.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td124 {width: 116.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td125 {width: 163.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td126 {width: 101.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td127 {width: 163.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td128 {width: 101.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td129 {width: 163.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td130 {width: 101.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td131 {width: 36.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td132 {width: 109.5px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td133 {width: 231.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td134 {width: 36.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td135 {width: 109.5px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td136 {width: 231.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td137 {width: 36.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td138 {width: 109.5px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td139 {width: 231.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td140 {width: 147.1px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td141 {width: 123.8px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td142 {width: 147.1px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td143 {width: 123.8px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td144 {width: 147.1px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td145 {width: 123.8px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td146 {width: 56.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td147 {width: 63.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td148 {width: 56.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td149 {width: 63.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td150 {width: 56.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td151 {width: 63.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td152 {width: 221.7px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td153 {width: 37.5px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td154 {width: 221.7px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td155 {width: 37.5px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td156 {width: 221.7px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td157 {width: 37.5px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td158 {width: 98.5px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td159 {width: 98.5px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td160 {width: 98.5px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td161 {width: 110.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td162 {width: 110.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td163 {width: 110.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td164 {width: 44.5px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td165 {width: 44.5px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td166 {width: 44.5px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td167 {width: 148.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td168 {width: 296.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td169 {width: 148.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td170 {width: 296.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td171 {width: 148.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td172 {width: 296.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td173 {width: 92.7px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td174 {width: 331.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td175 {width: 92.7px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td176 {width: 331.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td177 {width: 92.7px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td178 {width: 331.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td179 {width: 135.5px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td180 {width: 57.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td181 {width: 206.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td182 {width: 135.5px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td183 {width: 57.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td184 {width: 206.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td185 {width: 135.5px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td186 {width: 57.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td187 {width: 206.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td188 {width: 141.6px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td189 {width: 140.0px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td190 {width: 141.6px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td191 {width: 140.0px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td192 {width: 141.6px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td193 {width: 140.0px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td194 {width: 97.5px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td195 {width: 97.8px; background-color: #141e48; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td196 {width: 97.5px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td197 {width: 97.8px; background-color: #ffffff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td198 {width: 97.5px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+    td.td199 {width: 97.8px; background-color: #e2e8f6; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 1.0px 6.0px 1.0px 6.0px}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1"><b>CINEMA+  —  Product Requirements Specification</b></span><span class="s2"> </span><span class="s3">Internal — Founding Team  |  March 2026</span></p>
+<p class="p2"><span class="s1"> </span></p>
+<p class="p3"><span class="s1"><b>CINEMA+</b></span></p>
+<p class="p4"><span class="s1"><b>PRODUCT REQUIREMENTS SPECIFICATION</b></span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p6"><span class="s1"><i>Africa's Post-Cinema Revenue Infrastructure</i></span></p>
+<p class="p7"><span class="s1"> </span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td1">
+        <p class="p8"><span class="s1"><b>Document Version</b></span></p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p9"><span class="s1">PRS v1.0</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td1">
+        <p class="p8"><span class="s1"><b>Status</b></span></p>
+      </td>
+      <td valign="top" class="td3">
+        <p class="p9"><span class="s1">Active — Founding Team Use</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td1">
+        <p class="p8"><span class="s1"><b>Date</b></span></p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p9"><span class="s1">March 2026</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td1">
+        <p class="p8"><span class="s1"><b>Classification</b></span></p>
+      </td>
+      <td valign="top" class="td3">
+        <p class="p9"><span class="s1">Internal — Founding Team</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td1">
+        <p class="p8"><span class="s1"><b>Authors</b></span></p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p9"><span class="s1">Temitope Ishola (CEO) · Engr. Adedeji Adeleke (CTO) · Ms. Hannah Ogungbemi (CoS)</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td1">
+        <p class="p8"><span class="s1"><b>Approvers</b></span></p>
+      </td>
+      <td valign="top" class="td3">
+        <p class="p9"><span class="s1">Temitope Ishola, CEO — Cinema+ Ltd</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td1">
+        <p class="p8"><span class="s1"><b>Based On</b></span></p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p9"><span class="s1">Cinema+ Phase 0 Master Execution Brief v1.0</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td1">
+        <p class="p8"><span class="s1"><b>Exchange Rate Basis</b></span></p>
+      </td>
+      <td valign="top" class="td3">
+        <p class="p9"><span class="s1">₦1,500 = $1 USD (all projections)</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p10"><span class="s1"> </span></p>
+<p class="p11"><span class="s1">contact@cinemaplus.ng  |  www.cinemaplus.ng</span></p>
+<p class="p12"><span class="s1"></span><br></p>
+<p class="p13"><span class="s1"><b>1. EXECUTIVE SUMMARY</b></span></p>
+<p class="p14"><span class="s1">Cinema+ Ltd is building Africa's first post-cinema Transactional Video-on-Demand (TVOD) platform, live events Pay-Per-View (PPV) infrastructure, and Producer Analytics SaaS — designed to create permanent, transparent, and compounding revenue for African filmmakers, creators, and live event artists. The platform captures the invisible revenue window that opens after a film leaves cinema and before piracy consumes the audience that would have paid.</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>1.1 Core Mission</b></span></p>
+<p class="p16"><span class="s1"><i>"The post-cinema revenue layer for African film." Every Nollywood film leaves cinema after 4–12 weeks. After that, it earns nothing — while piracy collects the audience that would have paid. Cinema+ captures that invisible post-cinema window and turns it into permanent, compounding digital revenue for the producer.</i></span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>1.2 Key Differentiators</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Perpetual Royalty Architecture: 48-hour Paystack Split settlement — no platform holds creator money for weeks</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Producer Analytics Dashboard: Real-time earnings visibility and royalty statements — no competitor offers this</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Post-Cinema TVOD Focus: Dedicated positioning for the 1,800+ Nollywood films per year that have no legal digital home</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Live Events PPV Vertical: Standalone paid live streaming for African cultural events — concerts, comedy, faith, awards</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Diaspora-Optimised Infrastructure: Flutterwave USD/GBP/EUR payment rails for 1.7M+ Nigerian diaspora</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Creator Economics as Philosophy: Underlying artist declarations, cast residuals, and Cinema+ Wrapped — not features bolted on</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>1.3 High-Level Product Vision</b></span></p>
+<p class="p14"><span class="s1">Cinema+ is not a streaming platform. It is African entertainment revenue infrastructure. The distinction determines every product decision, producer conversation, and investor pitch. In 10–14 months from Phase 1 PWA launch, Cinema+ targets ₦100M gross revenue — a threshold that transforms every subsequent conversation with investors, producers, talent, and media.</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td4">
+        <p class="p18"><span class="s1"><b>Pillar</b></span></p>
+      </td>
+      <td valign="top" class="td5">
+        <p class="p18"><span class="s1"><b>Description</b></span></p>
+      </td>
+      <td valign="top" class="td6">
+        <p class="p18"><span class="s1"><b>Phase</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td7">
+        <p class="p9"><span class="s1">Cinema+ Films</span></p>
+      </td>
+      <td valign="top" class="td8">
+        <p class="p9"><span class="s1">Post-cinema TVOD — rental, purchase, family pack for Nollywood catalog</span></p>
+      </td>
+      <td valign="top" class="td9">
+        <p class="p9"><span class="s1">Phase 0 → Phase 1</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td10">
+        <p class="p9"><span class="s1">Cinema+ Live</span></p>
+      </td>
+      <td valign="top" class="td11">
+        <p class="p9"><span class="s1">PPV live streaming — concerts, comedy, faith, awards, premieres</span></p>
+      </td>
+      <td valign="top" class="td12">
+        <p class="p9"><span class="s1">Month 4 pilot</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td7">
+        <p class="p9"><span class="s1">Cinema+ World</span></p>
+      </td>
+      <td valign="top" class="td8">
+        <p class="p9"><span class="s1">Global content — Bollywood, Hollywood indie, K-drama, Francophone African</span></p>
+      </td>
+      <td valign="top" class="td9">
+        <p class="p9"><span class="s1">Year 2</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td10">
+        <p class="p9"><span class="s1">Producer Dashboard</span></p>
+      </td>
+      <td valign="top" class="td11">
+        <p class="p9"><span class="s1">B2B SaaS analytics layer across all verticals</span></p>
+      </td>
+      <td valign="top" class="td12">
+        <p class="p9"><span class="s1">Month 6+</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p12"><span class="s1"></span><br></p>
+<p class="p13"><span class="s1"><b>2. PRODUCT OVERVIEW</b></span></p>
+<p class="p15"><span class="s1"><b>2.1 Product Name &amp; One-Liner</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td13">
+        <p class="p18"><span class="s1"><b>Attribute</b></span></p>
+      </td>
+      <td valign="top" class="td14">
+        <p class="p18"><span class="s1"><b>Detail</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td15">
+        <p class="p9"><span class="s1">Product Name</span></p>
+      </td>
+      <td valign="top" class="td16">
+        <p class="p9"><span class="s1">Cinema+</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td17">
+        <p class="p9"><span class="s1">Legal Entity</span></p>
+      </td>
+      <td valign="top" class="td18">
+        <p class="p9"><span class="s1">Cinema+ Ltd</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td15">
+        <p class="p9"><span class="s1">One-Liner</span></p>
+      </td>
+      <td valign="top" class="td16">
+        <p class="p9"><span class="s1">"The post-cinema revenue layer for African film."</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td17">
+        <p class="p9"><span class="s1">Headquarters</span></p>
+      </td>
+      <td valign="top" class="td18">
+        <p class="p9"><span class="s1">Nigeria (Ibadan / Lagos base)</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td15">
+        <p class="p9"><span class="s1">Stage</span></p>
+      </td>
+      <td valign="top" class="td16">
+        <p class="p9"><span class="s1">Pre-revenue — Phase 0 validation (March 2026)</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td17">
+        <p class="p9"><span class="s1">Primary Market</span></p>
+      </td>
+      <td valign="top" class="td18">
+        <p class="p9"><span class="s1">Nigeria domestic + Nigerian / African diaspora globally</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td15">
+        <p class="p9"><span class="s1">Target Content</span></p>
+      </td>
+      <td valign="top" class="td16">
+        <p class="p9"><span class="s1">Post-cinema Nollywood films (Phase 1) → pan-African (Phase 2) → global indie (Phase 2+)</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td17">
+        <p class="p9"><span class="s1">Exchange Rate</span></p>
+      </td>
+      <td valign="top" class="td18">
+        <p class="p9"><span class="s1">₦1,500 = $1 USD (all projections)</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>2.2 Core Philosophy — Perpetual Royalty Architecture</b></span></p>
+<p class="p14"><span class="s1">Cinema+'s creator economics are not a feature — they are the philosophical foundation of the platform. Every element below distinguishes Cinema+ from every competitor in the market:</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">48-hour Paystack Split payment — revenue settled to producer within 48 hours of each transaction</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Monthly Royalty Statement PDF — a formal document, not a casual report</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Underlying artist declaration — musicians, DPs, and key creatives get documented sub-splits</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Cinema+ Production Rider — standard contract addendum for cast residuals (Phase 2)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Cinema+ Wrapped — annual creator earnings shareable report, published each December</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>2.3 Target Users</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td19">
+        <p class="p18"><span class="s1"><b>User Type</b></span></p>
+      </td>
+      <td valign="top" class="td20">
+        <p class="p18"><span class="s1"><b>Description</b></span></p>
+      </td>
+      <td valign="top" class="td21">
+        <p class="p18"><span class="s1"><b>Primary Need</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td22">
+        <p class="p9"><span class="s1">Nollywood Producer / Rights Holder</span></p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p9"><span class="s1">Film producers with post-cinema titles currently earning ₦0 from digital</span></p>
+      </td>
+      <td valign="top" class="td23">
+        <p class="p9"><span class="s1">Revenue activation + earnings visibility</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td24">
+        <p class="p9"><span class="s1">Nigerian Domestic Audience</span></p>
+      </td>
+      <td valign="top" class="td3">
+        <p class="p9"><span class="s1">220M Nigerians; only 102 cinema screens; majority physically excluded from cinema</span></p>
+      </td>
+      <td valign="top" class="td25">
+        <p class="p9"><span class="s1">Legal access to films they want to watch</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td22">
+        <p class="p9"><span class="s1">Diaspora Audience</span></p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p9"><span class="s1">1.7M+ Nigerians abroad; highest willingness-to-pay; no legal Nollywood access</span></p>
+      </td>
+      <td valign="top" class="td23">
+        <p class="p9"><span class="s1">USD/GBP/EUR-priced access to home content</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td24">
+        <p class="p9"><span class="s1">Live Event Artist / Organiser</span></p>
+      </td>
+      <td valign="top" class="td3">
+        <p class="p9"><span class="s1">Comedy, music, faith, awards event organisers seeking digital PPV revenue</span></p>
+      </td>
+      <td valign="top" class="td25">
+        <p class="p9"><span class="s1">Monetise events beyond physical venue capacity</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td22">
+        <p class="p9"><span class="s1">Producer Dashboard User</span></p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p9"><span class="s1">Producers &amp; labels paying ₦50K–₦150K/month for real-time analytics SaaS</span></p>
+      </td>
+      <td valign="top" class="td23">
+        <p class="p9"><span class="s1">Audience intelligence + royalty reporting</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>2.4 Three Core Verticals + Producer Dashboard</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td4">
+        <p class="p18"><span class="s1"><b>Vertical</b></span></p>
+      </td>
+      <td valign="top" class="td26">
+        <p class="p18"><span class="s1"><b>Description</b></span></p>
+      </td>
+      <td valign="top" class="td27">
+        <p class="p18"><span class="s1"><b>Revenue Model</b></span></p>
+      </td>
+      <td valign="top" class="td28">
+        <p class="p18"><span class="s1"><b>Launch</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td7">
+        <p class="p9"><span class="s1">Cinema+ Films</span></p>
+      </td>
+      <td valign="top" class="td29">
+        <p class="p9"><span class="s1">Post-cinema TVOD — Nollywood + pan-African rental and permanent purchase. Long-tail catalog earning permanently.</span></p>
+      </td>
+      <td valign="top" class="td30">
+        <p class="p9"><span class="s1">60/40 rev share (producer/Cinema+)</span></p>
+      </td>
+      <td valign="top" class="td31">
+        <p class="p9"><span class="s1">Phase 0 now → Phase 1 PWA</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td10">
+        <p class="p9"><span class="s1">Cinema+ Live</span></p>
+      </td>
+      <td valign="top" class="td32">
+        <p class="p9"><span class="s1">PPV live streaming — concerts, comedy, faith events, awards, premieres. Tiered pricing.</span></p>
+      </td>
+      <td valign="top" class="td33">
+        <p class="p9"><span class="s1">50/50 rev share with artist/event partner</span></p>
+      </td>
+      <td valign="top" class="td34">
+        <p class="p9"><span class="s1">Month 4 pilot</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td7">
+        <p class="p9"><span class="s1">Cinema+ World</span></p>
+      </td>
+      <td valign="top" class="td29">
+        <p class="p9"><span class="s1">Global content — Bollywood, Hollywood indie, K-drama, Francophone African, Latin. Diaspora-facing.</span></p>
+      </td>
+      <td valign="top" class="td30">
+        <p class="p9"><span class="s1">TBD — Year 2 licensing model</span></p>
+      </td>
+      <td valign="top" class="td31">
+        <p class="p9"><span class="s1">Year 2 expansion</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td10">
+        <p class="p9"><span class="s1">Producer Dashboard</span></p>
+      </td>
+      <td valign="top" class="td32">
+        <p class="p9"><span class="s1">B2B SaaS layer across all verticals — real-time analytics, audience demographics, royalty PDFs</span></p>
+      </td>
+      <td valign="top" class="td33">
+        <p class="p9"><span class="s1">₦50,000–₦150,000/month recurring SaaS</span></p>
+      </td>
+      <td valign="top" class="td34">
+        <p class="p9"><span class="s1">Month 6+</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p12"><span class="s1"></span><br></p>
+<p class="p13"><span class="s1"><b>3. PROBLEM STATEMENT &amp; OPPORTUNITY</b></span></p>
+<p class="p14"><span class="s1">The Nigerian film industry produces roughly 2,500 films per year. Only 20–30 reach Netflix. The remaining 1,800+ have no clean, accessible, legal digital home. This is not an audience problem — the audience exists and is actively searching. It is an infrastructure problem.</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>3.1 The Problem Landscape</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td35">
+        <p class="p18"><span class="s1"><b>Problem</b></span></p>
+      </td>
+      <td valign="top" class="td36">
+        <p class="p18"><span class="s1"><b>Impact</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td37">
+        <p class="p9"><span class="s1">Cinema window closes after 2–4 weeks</span></p>
+      </td>
+      <td valign="top" class="td38">
+        <p class="p9"><span class="s1">Producer earns nothing from digital after cinema</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td39">
+        <p class="p9"><span class="s1">Cinemas take 40–60% of box office gross</span></p>
+      </td>
+      <td valign="top" class="td40">
+        <p class="p9"><span class="s1">Producer may keep only 25–30% of gross revenue</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td37">
+        <p class="p9"><span class="s1">Netflix/Amazon have pulled back from Nollywood</span></p>
+      </td>
+      <td valign="top" class="td38">
+        <p class="p9"><span class="s1">2,000+ films/year have no streaming home</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td39">
+        <p class="p9"><span class="s1">YouTube pays African creators cents on the dollar</span></p>
+      </td>
+      <td valign="top" class="td40">
+        <p class="p9"><span class="s1">Race-to-the-bottom content economics</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td37">
+        <p class="p9"><span class="s1">No producer analytics on any current platform</span></p>
+      </td>
+      <td valign="top" class="td38">
+        <p class="p9"><span class="s1">Creators have zero visibility into who watches their work</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td39">
+        <p class="p9"><span class="s1">Piracy costs the industry ~40% of potential revenue</span></p>
+      </td>
+      <td valign="top" class="td40">
+        <p class="p9"><span class="s1">Audiences watch for free what they would pay for</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td37">
+        <p class="p9"><span class="s1">102 cinema screens for 220 million Nigerians</span></p>
+      </td>
+      <td valign="top" class="td38">
+        <p class="p9"><span class="s1">Most Nigerians physically cannot access cinema</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td39">
+        <p class="p9"><span class="s1">Diaspora (1.7M+) has no legal Nollywood access</span></p>
+      </td>
+      <td valign="top" class="td40">
+        <p class="p9"><span class="s1">Highest-willingness-to-pay audience entirely unserved</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>3.2 The Invisible Post-Cinema Window</b></span></p>
+<p class="p16"><span class="s1"><i>Every Nollywood film leaves cinema after 4–12 weeks. After that, it earns nothing — while piracy collects the audience that would have paid. Cinema+ captures that invisible post-cinema window and turns it into permanent, compounding digital revenue for the producer. The comparison for every producer is not "Cinema+ vs Netflix" — it is "Cinema+ vs. ₦0 and piracy."</i></span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>3.3 The Structural Opportunity</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">1,800+ Nollywood films per year need a legal digital home — Cinema+ is that home</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Nigerian diaspora (1.7M+) is the highest-willingness-to-pay Nollywood audience, currently entirely unserved</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">African live events market is unmonetised digitally — no dedicated PPV infrastructure exists</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Producer analytics is a gap every creator feels but no platform has addressed</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">iROKOtv's SVOD failure proves the market exists — it failed on model, not demand</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p12"><span class="s1"></span><br></p>
+<p class="p13"><span class="s1"><b>4. PRODUCT VISION &amp; SUCCESS CRITERIA</b></span></p>
+<p class="p15"><span class="s1"><b>4.1 Long-Term Vision</b></span></p>
+<p class="p14"><span class="s1">Cinema+ becomes Africa's definitive post-cinema revenue infrastructure — the layer between cinema release and audience consumption that every African filmmaker depends on. In 10–14 months from Phase 1 PWA launch, Cinema+ crosses ₦100M gross revenue — unlocking a fundable seed narrative and a market-defining position as the platform that proved African creators can earn permanently and transparently from their work.</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>4.2 Phase 0 Success Definition</b></span></p>
+<p class="p14"><span class="s1">Phase 0 (Weeks 1–8) is a manual validation sprint. No app. No platform. The sole purpose is to prove the core thesis: will Nigerians pay for post-cinema Nollywood content on a dedicated TVOD model?</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p14"><span class="s1"><b>Phase 0 is declared successful when ALL of the following are true:</b></span></p>
+<p class="p5"><span class="s1"> </span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td41">
+        <p class="p18"><span class="s1"><b>Success Criterion</b></span></p>
+      </td>
+      <td valign="top" class="td19">
+        <p class="p18"><span class="s1"><b>Target</b></span></p>
+      </td>
+      <td valign="top" class="td42">
+        <p class="p18"><span class="s1"><b>Owner</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td43">
+        <p class="p9"><span class="s1">Producers signed (Phase 0 agreements)</span></p>
+      </td>
+      <td valign="top" class="td22">
+        <p class="p9"><span class="s1">5 producers</span></p>
+      </td>
+      <td valign="top" class="td44">
+        <p class="p9"><span class="s1">CEO</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td45">
+        <p class="p9"><span class="s1">Titles live on Phase 0 platform</span></p>
+      </td>
+      <td valign="top" class="td24">
+        <p class="p9"><span class="s1">5 titles</span></p>
+      </td>
+      <td valign="top" class="td46">
+        <p class="p9"><span class="s1">CEO + CTO</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td43">
+        <p class="p9"><span class="s1">Paying transactions completed</span></p>
+      </td>
+      <td valign="top" class="td22">
+        <p class="p9"><span class="s1">500 transactions</span></p>
+      </td>
+      <td valign="top" class="td44">
+        <p class="p9"><span class="s1">CEO</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td45">
+        <p class="p9"><span class="s1">Gross revenue collected (Paystack + Flutterwave)</span></p>
+      </td>
+      <td valign="top" class="td24">
+        <p class="p9"><span class="s1">₦750,000 minimum</span></p>
+      </td>
+      <td valign="top" class="td46">
+        <p class="p9"><span class="s1">CEO</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td43">
+        <p class="p9"><span class="s1">Producer settlements executed (48-hour SLA)</span></p>
+      </td>
+      <td valign="top" class="td22">
+        <p class="p9"><span class="s1">100% of transactions</span></p>
+      </td>
+      <td valign="top" class="td44">
+        <p class="p9"><span class="s1">CTO</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td45">
+        <p class="p9"><span class="s1">Cinema+ Ltd incorporated with CAC</span></p>
+      </td>
+      <td valign="top" class="td24">
+        <p class="p9"><span class="s1">Filed &amp; confirmed</span></p>
+      </td>
+      <td valign="top" class="td46">
+        <p class="p9"><span class="s1">CEO + CoS</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td43">
+        <p class="p9"><span class="s1">NFVCB inquiry filed and tracked</span></p>
+      </td>
+      <td valign="top" class="td22">
+        <p class="p9"><span class="s1">Filed + response received/followed up</span></p>
+      </td>
+      <td valign="top" class="td44">
+        <p class="p9"><span class="s1">CEO</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td45">
+        <p class="p9"><span class="s1">Phase 1 PWA architecture documented &amp; wireframed</span></p>
+      </td>
+      <td valign="top" class="td24">
+        <p class="p9"><span class="s1">Complete, ready for build</span></p>
+      </td>
+      <td valign="top" class="td46">
+        <p class="p9"><span class="s1">CTO</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td43">
+        <p class="p9"><span class="s1">Live event partner confirmed for Month 4 PPV pilot</span></p>
+      </td>
+      <td valign="top" class="td22">
+        <p class="p9"><span class="s1">1 partner confirmed</span></p>
+      </td>
+      <td valign="top" class="td44">
+        <p class="p9"><span class="s1">CEO</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>4.3 Key Phase 0 Validation Goals</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Prove payment conversion: Nigerians will pay ₦1,500–₦2,500 for a legal post-cinema Nollywood title</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Prove producer trust: Filmmakers will license content without upfront payment, on 60/40 rev share + 48-hr settlement</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Prove diaspora demand: USD/GBP transactions confirm willingness to pay at $3.50–$5.00 rates</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Prove the settlement promise: 100% of producers receive their 60% within 48 hours — no exceptions</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Generate the traction narrative: Documented evidence for YC W2027 application and seed investor conversations</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p12"><span class="s1"></span><br></p>
+<p class="p13"><span class="s1"><b>5. USER PERSONAS</b></span></p>
+<p class="p15"><span class="s1"><b>Persona 1 — Nollywood Producer / Rights Holder</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td47">
+        <p class="p18"><span class="s1"><b>Attribute</b></span></p>
+      </td>
+      <td valign="top" class="td14">
+        <p class="p18"><span class="s1"><b>Detail</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td48">
+        <p class="p9"><span class="s1">Who</span></p>
+      </td>
+      <td valign="top" class="td16">
+        <p class="p9"><span class="s1">Nigerian film producer with 1+ post-cinema titles currently earning ₦0 from digital</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td49">
+        <p class="p9"><span class="s1">Pain</span></p>
+      </td>
+      <td valign="top" class="td18">
+        <p class="p9"><span class="s1">Cinema closed 4 weeks after release. Film is on YouTube (uploaded without permission) or piracy sites. No legal digital income. No visibility into who watches.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td48">
+        <p class="p9"><span class="s1">Goal</span></p>
+      </td>
+      <td valign="top" class="td16">
+        <p class="p9"><span class="s1">Monetise existing catalog. See real earnings data. Get paid fast.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td49">
+        <p class="p9"><span class="s1">Cinema+ Value Prop</span></p>
+      </td>
+      <td valign="top" class="td18">
+        <p class="p9"><span class="s1">60% revenue share. 48-hour settlement. Real-time analytics (Phase 1+). Monthly royalty PDF.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td48">
+        <p class="p9"><span class="s1">Phase 0 Outreach Targets</span></p>
+      </td>
+      <td valign="top" class="td16">
+        <p class="p9"><span class="s1">Niyi Akinmolayan (Colours of Fire), Toyin Abraham (Oversabi Aunty), Ini Edo (A Very Dirty Christmas)</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td49">
+        <p class="p9"><span class="s1">Decision Trigger</span></p>
+      </td>
+      <td valign="top" class="td18">
+        <p class="p9"><span class="s1">Currently earning ₦0 from digital. Cinema+ is ₦0-risk — no upfront fees, no exclusivity required.</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>Persona 2 — Nigerian Domestic Audience</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td50">
+        <p class="p18"><span class="s1"><b>Attribute</b></span></p>
+      </td>
+      <td valign="top" class="td14">
+        <p class="p18"><span class="s1"><b>Detail</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td51">
+        <p class="p9"><span class="s1">Who</span></p>
+      </td>
+      <td valign="top" class="td16">
+        <p class="p9"><span class="s1">Urban Nigerian, 18–45, smartphone-native, has watched Nollywood in cinema or on YouTube</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td52">
+        <p class="p9"><span class="s1">Pain</span></p>
+      </td>
+      <td valign="top" class="td18">
+        <p class="p9"><span class="s1">Films leave cinema fast. Piracy alternatives feel risky or low-quality. No single legal platform for Nigerian content.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td51">
+        <p class="p9"><span class="s1">Goal</span></p>
+      </td>
+      <td valign="top" class="td16">
+        <p class="p9"><span class="s1">Watch the Nollywood film they missed in cinema, or rewatch a favourite, without guilt or malware.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td52">
+        <p class="p9"><span class="s1">Willingness to Pay</span></p>
+      </td>
+      <td valign="top" class="td18">
+        <p class="p9"><span class="s1">₦1,200–₦1,800 rental / ₦2,500–₦3,500 purchase. Evidence: Circuits.tv and HHN TV both validate Nigerian paid digital consumption.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td51">
+        <p class="p9"><span class="s1">Payment Preference</span></p>
+      </td>
+      <td valign="top" class="td16">
+        <p class="p9"><span class="s1">Paystack — card, bank transfer, USSD (mobile-first)</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td52">
+        <p class="p9"><span class="s1">Phase 0 Behaviour</span></p>
+      </td>
+      <td valign="top" class="td18">
+        <p class="p9"><span class="s1">Reached via producer's social media announcement. Clicks link. Pays via Paystack. Receives password-protected Vimeo link.</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>Persona 3 — Diaspora Audience</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td50">
+        <p class="p18"><span class="s1"><b>Attribute</b></span></p>
+      </td>
+      <td valign="top" class="td14">
+        <p class="p18"><span class="s1"><b>Detail</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td51">
+        <p class="p9"><span class="s1">Who</span></p>
+      </td>
+      <td valign="top" class="td16">
+        <p class="p9"><span class="s1">1.7M+ Nigerians abroad (UK, US, Canada, Europe). Highest willingness-to-pay Nollywood audience.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td52">
+        <p class="p9"><span class="s1">Pain</span></p>
+      </td>
+      <td valign="top" class="td18">
+        <p class="p9"><span class="s1">No legal way to watch new Nollywood releases. YouTube uploads are incomplete or poor quality. No platform built for diaspora.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td51">
+        <p class="p9"><span class="s1">Goal</span></p>
+      </td>
+      <td valign="top" class="td16">
+        <p class="p9"><span class="s1">Stay connected to Nigerian culture. Watch new films the same window as home audience.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td52">
+        <p class="p9"><span class="s1">Willingness to Pay</span></p>
+      </td>
+      <td valign="top" class="td18">
+        <p class="p9"><span class="s1">$3.50 rental / $5.00 purchase — significantly above domestic pricing but still accessible.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td51">
+        <p class="p9"><span class="s1">Payment Preference</span></p>
+      </td>
+      <td valign="top" class="td16">
+        <p class="p9"><span class="s1">Flutterwave — USD, GBP, EUR card payments</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td52">
+        <p class="p9"><span class="s1">Strategic Value</span></p>
+      </td>
+      <td valign="top" class="td18">
+        <p class="p9"><span class="s1">Pays in hard currency. Lower price-resistance. WhatsApp diaspora communities as organic distribution channel.</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>Persona 4 — Live Event Artist / Organiser</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td53">
+        <p class="p18"><span class="s1"><b>Attribute</b></span></p>
+      </td>
+      <td valign="top" class="td14">
+        <p class="p18"><span class="s1"><b>Detail</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td54">
+        <p class="p9"><span class="s1">Who</span></p>
+      </td>
+      <td valign="top" class="td16">
+        <p class="p9"><span class="s1">Comedy, music, faith event, awards, or film premiere organiser with existing audience base</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td55">
+        <p class="p9"><span class="s1">Pain</span></p>
+      </td>
+      <td valign="top" class="td18">
+        <p class="p9"><span class="s1">Events limited to venue capacity. No infrastructure to monetise global/diaspora audience digitally. PPV is complex to set up.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td54">
+        <p class="p9"><span class="s1">Goal</span></p>
+      </td>
+      <td valign="top" class="td16">
+        <p class="p9"><span class="s1">Extend event revenue beyond ticket sales. Reach diaspora fans who cannot travel. Capture replay income.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td55">
+        <p class="p9"><span class="s1">Cinema+ Value Prop</span></p>
+      </td>
+      <td valign="top" class="td18">
+        <p class="p9"><span class="s1">50/50 revenue split. Cinema+ handles all streaming infrastructure. Replay TVOD at 65/35 post-event.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td54">
+        <p class="p9"><span class="s1">Priority Target</span></p>
+      </td>
+      <td valign="top" class="td16">
+        <p class="p9"><span class="s1">Dr. Opa Williams — Nite of a Thousand Laughs (NOTL). Highest-potential early live event partner.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td55">
+        <p class="p9"><span class="s1">Ticket Revenue Potential</span></p>
+      </td>
+      <td valign="top" class="td18">
+        <p class="p9"><span class="s1">10,000-viewer target per event @ ₦3,000–₦10,000 = ₦30M–₦100M gross per event</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>Persona 5 — Producer Dashboard User (Pro &amp; Premium)</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td56">
+        <p class="p18"><span class="s1"><b>Attribute</b></span></p>
+      </td>
+      <td valign="top" class="td14">
+        <p class="p18"><span class="s1"><b>Detail</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td57">
+        <p class="p9"><span class="s1">Who</span></p>
+      </td>
+      <td valign="top" class="td16">
+        <p class="p9"><span class="s1">Producer or entertainment label with 3+ titles on platform seeking data-driven content strategy</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td58">
+        <p class="p9"><span class="s1">Pain</span></p>
+      </td>
+      <td valign="top" class="td18">
+        <p class="p9"><span class="s1">No platform provides real analytics. Cannot see who watches, where, when. Royalty statements are informal or delayed.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td57">
+        <p class="p9"><span class="s1">Goal</span></p>
+      </td>
+      <td valign="top" class="td16">
+        <p class="p9"><span class="s1">Make content decisions based on data. Prove ROI to investors or funders. Have formal monthly statements for accounting.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td58">
+        <p class="p9"><span class="s1">Pro Tier (₦50,000/month)</span></p>
+      </td>
+      <td valign="top" class="td18">
+        <p class="p9"><span class="s1">Real-time views dashboard, audience demographics, monthly royalty PDF, basic transaction log</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td57">
+        <p class="p9"><span class="s1">Premium Tier (₦150,000/month)</span></p>
+      </td>
+      <td valign="top" class="td16">
+        <p class="p9"><span class="s1">All Pro features + underlying artist sub-split reporting, custom date range exports, priority support</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td58">
+        <p class="p9"><span class="s1">Phase</span></p>
+      </td>
+      <td valign="top" class="td18">
+        <p class="p9"><span class="s1">Month 6+ launch. B2B SaaS recurring revenue layer across all Cinema+ verticals.</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p12"><span class="s1"></span><br></p>
+<p class="p13"><span class="s1"><b>6. CORE FEATURES &amp; FUNCTIONAL REQUIREMENTS</b></span></p>
+<p class="p15"><span class="s1"><b>6.1 Cinema+ Films — Post-Cinema TVOD</b></span></p>
+<p class="p19"><span class="s1"><b>6.1.1 Content Types &amp; Licensing Models</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td59">
+        <p class="p18"><span class="s1"><b>Licensing Structure</b></span></p>
+      </td>
+      <td valign="top" class="td26">
+        <p class="p18"><span class="s1"><b>Description</b></span></p>
+      </td>
+      <td valign="top" class="td60">
+        <p class="p18"><span class="s1"><b>Rev Share (Producer / Cinema+)</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td61">
+        <p class="p9"><span class="s1">Pure Revenue Share</span></p>
+      </td>
+      <td valign="top" class="td29">
+        <p class="p9"><span class="s1">No MG. 60/40 split from first naira earned. Producer risks nothing.</span></p>
+      </td>
+      <td valign="top" class="td62">
+        <p class="p9"><span class="s1">60% / 40%</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td63">
+        <p class="p9"><span class="s1">MG + Revenue Share</span></p>
+      </td>
+      <td valign="top" class="td32">
+        <p class="p9"><span class="s1">Small MG (₦50K–₦150K) against 65% rev share. MG recouped first.</span></p>
+      </td>
+      <td valign="top" class="td64">
+        <p class="p9"><span class="s1">65% / 35% (post-recoup)</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td61">
+        <p class="p9"><span class="s1">Back Catalog Royalty Activation</span></p>
+      </td>
+      <td valign="top" class="td29">
+        <p class="p9"><span class="s1">For historical titles earning ₦0 from piracy-dominated digital space.</span></p>
+      </td>
+      <td valign="top" class="td62">
+        <p class="p9"><span class="s1">60% / 40%</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td63">
+        <p class="p9"><span class="s1">Digital Premiere Window</span></p>
+      </td>
+      <td valign="top" class="td32">
+        <p class="p9"><span class="s1">30–60 day exclusive window marketed as a cultural event. Urgency model.</span></p>
+      </td>
+      <td valign="top" class="td64">
+        <p class="p9"><span class="s1">60% / 40%</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td61">
+        <p class="p9"><span class="s1">White-Glove Deal</span></p>
+      </td>
+      <td valign="top" class="td29">
+        <p class="p9"><span class="s1">Cinema+ handles digitisation, metadata, listing, analytics. Higher Cinema+ share.</span></p>
+      </td>
+      <td valign="top" class="td62">
+        <p class="p9"><span class="s1">Negotiated</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td63">
+        <p class="p9"><span class="s1">Equity / Profit Participation</span></p>
+      </td>
+      <td valign="top" class="td32">
+        <p class="p9"><span class="s1">Rare. Multi-title catalog holders with exceptional leverage only.</span></p>
+      </td>
+      <td valign="top" class="td64">
+        <p class="p9"><span class="s1">Negotiated</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p19"><span class="s1"><b>6.1.2 Viewer Purchase &amp; Access Flow</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">User arrives at title landing page (Carrd/Webflow in Phase 0; PWA in Phase 1)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Selects rental (48-hour), purchase (permanent/EST), or family pack (4 screens, 72hr)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Pays via Paystack (Nigeria) or Flutterwave (diaspora)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Phase 0: Receives password-protected Vimeo link via WhatsApp/email within 10 minutes</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Phase 1: Receives in-app stream link immediately post-payment; DRM-protected</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Phase 1: Content hosted on AWS S3 + CloudFront + BunnyCDN (Africa-optimised)</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p19"><span class="s1"><b>6.1.3 Producer-Side Features</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Licensing agreement signed before title goes live (entertainment lawyer-reviewed)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Revenue split tracked automatically in Google Sheets (Phase 0) → PostgreSQL (Phase 1)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">48-hour Paystack Split settlement per transaction — non-negotiable SLA</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Monthly Royalty Statement PDF generated and delivered to producer</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Real-time dashboard access (Phase 1 Producer Dashboard)</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>6.2 Cinema+ Live — PPV Live Streaming</b></span></p>
+<p class="p19"><span class="s1"><b>6.2.1 Supported Event Types</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Stand-up comedy shows (priority: NOTL with Opa Williams)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Live music concerts and tours</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Faith and church events with large diaspora followings</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Film premieres with live Q&amp;A components</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Award ceremonies — Nollywood, music, entertainment</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p19"><span class="s1"><b>6.2.2 Ticket Tiers &amp; Pricing</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td65">
+        <p class="p18"><span class="s1"><b>Tier</b></span></p>
+      </td>
+      <td valign="top" class="td66">
+        <p class="p18"><span class="s1"><b>Nigeria (₦)</b></span></p>
+      </td>
+      <td valign="top" class="td67">
+        <p class="p18"><span class="s1"><b>Diaspora ($)</b></span></p>
+      </td>
+      <td valign="top" class="td68">
+        <p class="p18"><span class="s1"><b>Access</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td69">
+        <p class="p9"><span class="s1">Standard</span></p>
+      </td>
+      <td valign="top" class="td70">
+        <p class="p9"><span class="s1">₦3,000 – ₦3,500</span></p>
+      </td>
+      <td valign="top" class="td71">
+        <p class="p9"><span class="s1">$8 – $9</span></p>
+      </td>
+      <td valign="top" class="td72">
+        <p class="p9"><span class="s1">Single screen, live stream only</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td73">
+        <p class="p9"><span class="s1">Premium</span></p>
+      </td>
+      <td valign="top" class="td74">
+        <p class="p9"><span class="s1">₦5,500 – ₦6,500</span></p>
+      </td>
+      <td valign="top" class="td75">
+        <p class="p9"><span class="s1">$15 – $17</span></p>
+      </td>
+      <td valign="top" class="td76">
+        <p class="p9"><span class="s1">Single screen, live + 48hr replay</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td69">
+        <p class="p9"><span class="s1">VIP</span></p>
+      </td>
+      <td valign="top" class="td70">
+        <p class="p9"><span class="s1">₦9,000 – ₦10,000</span></p>
+      </td>
+      <td valign="top" class="td71">
+        <p class="p9"><span class="s1">$25 – $27</span></p>
+      </td>
+      <td valign="top" class="td72">
+        <p class="p9"><span class="s1">Single screen, full access + extras</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td73">
+        <p class="p9"><span class="s1">Group Watch (6 screens)</span></p>
+      </td>
+      <td valign="top" class="td74">
+        <p class="p9"><span class="s1">₦13,000 – ₦15,000</span></p>
+      </td>
+      <td valign="top" class="td75">
+        <p class="p9"><span class="s1">$35 – $40</span></p>
+      </td>
+      <td valign="top" class="td76">
+        <p class="p9"><span class="s1">6 simultaneous screens, live stream</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p19"><span class="s1"><b>6.2.3 Live Event Revenue Split &amp; Settlement</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td4">
+        <p class="p18"><span class="s1"><b>Party</b></span></p>
+      </td>
+      <td valign="top" class="td77">
+        <p class="p18"><span class="s1"><b>Live Event</b></span></p>
+      </td>
+      <td valign="top" class="td68">
+        <p class="p18"><span class="s1"><b>Replay TVOD (post-event)</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td7">
+        <p class="p9"><span class="s1">Artist / Event Partner</span></p>
+      </td>
+      <td valign="top" class="td78">
+        <p class="p9"><span class="s1">50%</span></p>
+      </td>
+      <td valign="top" class="td72">
+        <p class="p9"><span class="s1">65%</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td10">
+        <p class="p9"><span class="s1">Cinema+</span></p>
+      </td>
+      <td valign="top" class="td79">
+        <p class="p9"><span class="s1">50%</span></p>
+      </td>
+      <td valign="top" class="td76">
+        <p class="p9"><span class="s1">35%</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td7">
+        <p class="p9"><span class="s1">Settlement timeline</span></p>
+      </td>
+      <td valign="top" class="td78">
+        <p class="p9"><span class="s1">48 hours post-event</span></p>
+      </td>
+      <td valign="top" class="td72">
+        <p class="p9"><span class="s1">48 hours per transaction</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p19"><span class="s1"><b>6.2.4 Live Streaming Technical Flow (Phase 1)</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Ingestion: AWS IVS (Interactive Video Service)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Delivery: BunnyCDN — Africa-optimised edge nodes</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">DRM: Google Widevine (Android/Web) + Apple FairPlay (iOS)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Anti-piracy: Forensic watermarking per individual stream</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Concurrent viewer target: 10,000+ per event (Phase 1 architecture)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Stream quality: Adaptive bitrate for variable Nigerian network conditions</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>6.3 Producer Dashboard — B2B SaaS</b></span></p>
+<p class="p19"><span class="s1"><b>6.3.1 Pro Tier — ₦50,000/month</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Real-time views and plays dashboard</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Audience demographics: location, device, time-of-day heatmaps</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Revenue tracker: gross, Cinema+ share, producer share per title</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Monthly Royalty Statement PDF — auto-generated, downloadable</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Basic transaction log with date, amount, country</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p19"><span class="s1"><b>6.3.2 Premium Tier — ₦150,000/month</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">All Pro Tier features</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Underlying artist sub-split reporting (musicians, DPs, key creatives)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Custom date range analytics exports</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Cross-title comparative analytics</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Priority support (4-hour response SLA)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Early access to Cinema+ Wrapped data (December annual report)</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>6.4 Cross-Cutting Features</b></span></p>
+<p class="p19"><span class="s1"><b>6.4.1 Perpetual Royalty Architecture</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">48-hour Paystack Split — no platform holds creator revenue beyond 48 hours</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Underlying artist declarations — sub-splits documented and enforced in contract</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Cinema+ Production Rider — standard addendum covering cast residuals (Phase 2)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Cinema+ Wrapped — annual creator earnings report, shareable, December annually</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p19"><span class="s1"><b>6.4.2 Payment &amp; Settlement Infrastructure</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td80">
+        <p class="p18"><span class="s1"><b>Market</b></span></p>
+      </td>
+      <td valign="top" class="td27">
+        <p class="p18"><span class="s1"><b>Provider</b></span></p>
+      </td>
+      <td valign="top" class="td81">
+        <p class="p18"><span class="s1"><b>Currencies</b></span></p>
+      </td>
+      <td valign="top" class="td60">
+        <p class="p18"><span class="s1"><b>Methods</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td82">
+        <p class="p9"><span class="s1">Nigeria (domestic)</span></p>
+      </td>
+      <td valign="top" class="td30">
+        <p class="p9"><span class="s1">Paystack + Paystack Split API</span></p>
+      </td>
+      <td valign="top" class="td83">
+        <p class="p9"><span class="s1">NGN (₦)</span></p>
+      </td>
+      <td valign="top" class="td62">
+        <p class="p9"><span class="s1">Card, bank transfer, USSD</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td84">
+        <p class="p9"><span class="s1">Diaspora (international)</span></p>
+      </td>
+      <td valign="top" class="td33">
+        <p class="p9"><span class="s1">Flutterwave</span></p>
+      </td>
+      <td valign="top" class="td85">
+        <p class="p9"><span class="s1">USD, GBP, EUR</span></p>
+      </td>
+      <td valign="top" class="td64">
+        <p class="p9"><span class="s1">Card, mobile money</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td82">
+        <p class="p9"><span class="s1">Payment failure target</span></p>
+      </td>
+      <td valign="top" class="td30">
+        <p class="p9"><span class="s1">&lt; 3% of all transactions</span></p>
+      </td>
+      <td valign="top" class="td83">
+        <p class="p9"><span class="s1">—</span></p>
+      </td>
+      <td valign="top" class="td62">
+        <p class="p9"><span class="s1">—</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td84">
+        <p class="p9"><span class="s1">Settlement SLA</span></p>
+      </td>
+      <td valign="top" class="td33">
+        <p class="p9"><span class="s1">48 hours post-transaction to producer</span></p>
+      </td>
+      <td valign="top" class="td85">
+        <p class="p9"><span class="s1">—</span></p>
+      </td>
+      <td valign="top" class="td64">
+        <p class="p9"><span class="s1">—</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p19"><span class="s1"><b>6.4.3 Anti-Piracy &amp; Security</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Phase 0: Password-protected Vimeo links + time-limited access + Vimeo watermarks</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Phase 1: Google Widevine DRM (Android/Chrome) + Apple FairPlay DRM (iOS/Safari)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Phase 1: Forensic watermarking embedded per individual stream session</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Phase 1: AWS S3 pre-signed URLs — content never directly accessible without auth</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Phase 1: No download allowed on any tier — stream-only delivery</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p19"><span class="s1"><b>6.4.4 Analytics &amp; Reporting</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Phase 0: Google Sheets manual producer earnings tracker (automated split calculations)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Phase 1: Mixpanel for viewer behaviour analytics (plays, completion rate, geography)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Phase 1: Custom producer dashboard powered by PostgreSQL data pipeline</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Phase 2: Cinema+ Wrapped annual shareable creator earnings report</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p12"><span class="s1"></span><br></p>
+<p class="p13"><span class="s1"><b>7. TECHNICAL REQUIREMENTS</b></span></p>
+<p class="p15"><span class="s1"><b>7.1 Phase 0 Technical Stack (Weeks 1–8)</b></span></p>
+<p class="p14"><span class="s1">Phase 0 is deliberately low-technology. The goal is to validate the payment and delivery flow with zero infrastructure cost — not to build the platform.</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td86">
+        <p class="p18"><span class="s1"><b>Tool</b></span></p>
+      </td>
+      <td valign="top" class="td5">
+        <p class="p18"><span class="s1"><b>Purpose</b></span></p>
+      </td>
+      <td valign="top" class="td42">
+        <p class="p18"><span class="s1"><b>Owner</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td87">
+        <p class="p9"><span class="s1">Carrd.co or Webflow</span></p>
+      </td>
+      <td valign="top" class="td8">
+        <p class="p9"><span class="s1">Landing page per film title — trailer, synopsis, Paystack payment button</span></p>
+      </td>
+      <td valign="top" class="td44">
+        <p class="p9"><span class="s1">CTO</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td88">
+        <p class="p9"><span class="s1">Paystack</span></p>
+      </td>
+      <td valign="top" class="td11">
+        <p class="p9"><span class="s1">Nigerian payment processing — card, bank transfer, USSD</span></p>
+      </td>
+      <td valign="top" class="td46">
+        <p class="p9"><span class="s1">CEO + CTO</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td87">
+        <p class="p9"><span class="s1">Flutterwave</span></p>
+      </td>
+      <td valign="top" class="td8">
+        <p class="p9"><span class="s1">Diaspora payment processing — USD, GBP, EUR</span></p>
+      </td>
+      <td valign="top" class="td44">
+        <p class="p9"><span class="s1">CTO</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td88">
+        <p class="p9"><span class="s1">Vimeo Pro</span></p>
+      </td>
+      <td valign="top" class="td11">
+        <p class="p9"><span class="s1">Password-protected video hosting — stream link sent post-payment</span></p>
+      </td>
+      <td valign="top" class="td46">
+        <p class="p9"><span class="s1">CTO</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td87">
+        <p class="p9"><span class="s1">Google Sheets</span></p>
+      </td>
+      <td valign="top" class="td8">
+        <p class="p9"><span class="s1">Producer earnings tracker — automated revenue split calculations</span></p>
+      </td>
+      <td valign="top" class="td44">
+        <p class="p9"><span class="s1">CTO</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td88">
+        <p class="p9"><span class="s1">Google Workspace</span></p>
+      </td>
+      <td valign="top" class="td11">
+        <p class="p9"><span class="s1">Team email, docs, shared drive (3 user accounts)</span></p>
+      </td>
+      <td valign="top" class="td46">
+        <p class="p9"><span class="s1">CoS</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td87">
+        <p class="p9"><span class="s1">WhatsApp Business</span></p>
+      </td>
+      <td valign="top" class="td8">
+        <p class="p9"><span class="s1">Producer communication + viewer customer support</span></p>
+      </td>
+      <td valign="top" class="td44">
+        <p class="p9"><span class="s1">CEO + CoS</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td88">
+        <p class="p9"><span class="s1">Notion / Trello</span></p>
+      </td>
+      <td valign="top" class="td11">
+        <p class="p9"><span class="s1">Project tracking across founding team</span></p>
+      </td>
+      <td valign="top" class="td46">
+        <p class="p9"><span class="s1">CoS</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>7.2 Phase 1 Target Architecture (Month 2–3 build)</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td89">
+        <p class="p18"><span class="s1"><b>Layer</b></span></p>
+      </td>
+      <td valign="top" class="td20">
+        <p class="p18"><span class="s1"><b>Technology</b></span></p>
+      </td>
+      <td valign="top" class="td90">
+        <p class="p18"><span class="s1"><b>Timeline</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td91">
+        <p class="p9"><span class="s1">Web Platform</span></p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p9"><span class="s1">React.js Progressive Web App (PWA)</span></p>
+      </td>
+      <td valign="top" class="td92">
+        <p class="p9"><span class="s1">Month 2–3</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td93">
+        <p class="p9"><span class="s1">Mobile App</span></p>
+      </td>
+      <td valign="top" class="td3">
+        <p class="p9"><span class="s1">React Native (iOS + Android)</span></p>
+      </td>
+      <td valign="top" class="td94">
+        <p class="p9"><span class="s1">Month 4–5</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td91">
+        <p class="p9"><span class="s1">Backend</span></p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p9"><span class="s1">Node.js + PostgreSQL</span></p>
+      </td>
+      <td valign="top" class="td92">
+        <p class="p9"><span class="s1">Month 2–3</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td93">
+        <p class="p9"><span class="s1">Video Hosting</span></p>
+      </td>
+      <td valign="top" class="td3">
+        <p class="p9"><span class="s1">AWS S3 + CloudFront + AWS Elemental MediaConvert</span></p>
+      </td>
+      <td valign="top" class="td94">
+        <p class="p9"><span class="s1">Month 2–3</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td91">
+        <p class="p9"><span class="s1">Live Streaming</span></p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p9"><span class="s1">AWS IVS (Interactive Video Service)</span></p>
+      </td>
+      <td valign="top" class="td92">
+        <p class="p9"><span class="s1">Month 4</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td93">
+        <p class="p9"><span class="s1">CDN</span></p>
+      </td>
+      <td valign="top" class="td3">
+        <p class="p9"><span class="s1">BunnyCDN — Africa-optimised edge nodes</span></p>
+      </td>
+      <td valign="top" class="td94">
+        <p class="p9"><span class="s1">Month 2–3</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td91">
+        <p class="p9"><span class="s1">DRM</span></p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p9"><span class="s1">Google Widevine (Android/Web) + Apple FairPlay (iOS)</span></p>
+      </td>
+      <td valign="top" class="td92">
+        <p class="p9"><span class="s1">Month 3–4</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td93">
+        <p class="p9"><span class="s1">Anti-Piracy</span></p>
+      </td>
+      <td valign="top" class="td3">
+        <p class="p9"><span class="s1">Forensic watermarking per individual stream session</span></p>
+      </td>
+      <td valign="top" class="td94">
+        <p class="p9"><span class="s1">Month 3–4</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td91">
+        <p class="p9"><span class="s1">Domestic Payments</span></p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p9"><span class="s1">Paystack + Paystack Split API</span></p>
+      </td>
+      <td valign="top" class="td92">
+        <p class="p9"><span class="s1">Month 2</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td93">
+        <p class="p9"><span class="s1">Diaspora Payments</span></p>
+      </td>
+      <td valign="top" class="td3">
+        <p class="p9"><span class="s1">Flutterwave</span></p>
+      </td>
+      <td valign="top" class="td94">
+        <p class="p9"><span class="s1">Month 2</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td91">
+        <p class="p9"><span class="s1">Analytics (Viewer)</span></p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p9"><span class="s1">Mixpanel</span></p>
+      </td>
+      <td valign="top" class="td92">
+        <p class="p9"><span class="s1">Month 2–3</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td93">
+        <p class="p9"><span class="s1">Analytics (Producer)</span></p>
+      </td>
+      <td valign="top" class="td3">
+        <p class="p9"><span class="s1">Custom dashboard — PostgreSQL data pipeline</span></p>
+      </td>
+      <td valign="top" class="td94">
+        <p class="p9"><span class="s1">Month 6</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>7.3 Non-Functional Requirements</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td95">
+        <p class="p18"><span class="s1"><b>Requirement</b></span></p>
+      </td>
+      <td valign="top" class="td96">
+        <p class="p18"><span class="s1"><b>Target</b></span></p>
+      </td>
+      <td valign="top" class="td97">
+        <p class="p18"><span class="s1"><b>Notes</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td98">
+        <p class="p9"><span class="s1">Video delivery time (Phase 0)</span></p>
+      </td>
+      <td valign="top" class="td99">
+        <p class="p9"><span class="s1">&lt; 10 minutes post-payment</span></p>
+      </td>
+      <td valign="top" class="td100">
+        <p class="p9"><span class="s1">Manual WhatsApp/email link delivery</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td101">
+        <p class="p9"><span class="s1">Payment failure rate</span></p>
+      </td>
+      <td valign="top" class="td102">
+        <p class="p9"><span class="s1">&lt; 3% of all transactions</span></p>
+      </td>
+      <td valign="top" class="td103">
+        <p class="p9"><span class="s1">Phase 0 and Phase 1</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td98">
+        <p class="p9"><span class="s1">Paystack uptime</span></p>
+      </td>
+      <td valign="top" class="td99">
+        <p class="p9"><span class="s1">100% during Phase 0</span></p>
+      </td>
+      <td valign="top" class="td100">
+        <p class="p9"><span class="s1">Backup account required as contingency</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td101">
+        <p class="p9"><span class="s1">Live stream latency</span></p>
+      </td>
+      <td valign="top" class="td102">
+        <p class="p9"><span class="s1">&lt; 30 seconds (broadcast-grade)</span></p>
+      </td>
+      <td valign="top" class="td103">
+        <p class="p9"><span class="s1">AWS IVS adaptive bitrate</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td98">
+        <p class="p9"><span class="s1">CDN performance</span></p>
+      </td>
+      <td valign="top" class="td99">
+        <p class="p9"><span class="s1">Africa-optimised delivery</span></p>
+      </td>
+      <td valign="top" class="td100">
+        <p class="p9"><span class="s1">BunnyCDN — sub-Saharan edge nodes</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td101">
+        <p class="p9"><span class="s1">Data protection</span></p>
+      </td>
+      <td valign="top" class="td102">
+        <p class="p9"><span class="s1">Nigerian NDPR compliance</span></p>
+      </td>
+      <td valign="top" class="td103">
+        <p class="p9"><span class="s1">No personal data stored without consent</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td98">
+        <p class="p9"><span class="s1">Technical failure resolution</span></p>
+      </td>
+      <td valign="top" class="td99">
+        <p class="p9"><span class="s1">&lt; 2 hours for any delivery failure</span></p>
+      </td>
+      <td valign="top" class="td100">
+        <p class="p9"><span class="s1">CTO owns with WhatsApp support backup</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td101">
+        <p class="p9"><span class="s1">Phase 1 PWA architecture</span></p>
+      </td>
+      <td valign="top" class="td102">
+        <p class="p9"><span class="s1">Complete document + wireframes by Week 6</span></p>
+      </td>
+      <td valign="top" class="td103">
+        <p class="p9"><span class="s1">Ready for build at Phase 0 close</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>7.4 Phase 0 vs Phase 1 Deliverables</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td104">
+        <p class="p18"><span class="s1"><b>Deliverable</b></span></p>
+      </td>
+      <td valign="top" class="td105">
+        <p class="p18"><span class="s1"><b>Phase 0 (Weeks 1–8)</b></span></p>
+      </td>
+      <td valign="top" class="td106">
+        <p class="p18"><span class="s1"><b>Phase 1 (Month 2–5)</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td107">
+        <p class="p9"><span class="s1">Content delivery</span></p>
+      </td>
+      <td valign="top" class="td108">
+        <p class="p9"><span class="s1">Vimeo Pro password-protected links</span></p>
+      </td>
+      <td valign="top" class="td109">
+        <p class="p9"><span class="s1">AWS S3 + CloudFront stream in PWA</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td110">
+        <p class="p9"><span class="s1">Payment (domestic)</span></p>
+      </td>
+      <td valign="top" class="td111">
+        <p class="p9"><span class="s1">Paystack standalone payment links</span></p>
+      </td>
+      <td valign="top" class="td112">
+        <p class="p9"><span class="s1">Paystack integrated in PWA checkout</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td107">
+        <p class="p9"><span class="s1">Payment (diaspora)</span></p>
+      </td>
+      <td valign="top" class="td108">
+        <p class="p9"><span class="s1">Flutterwave standalone links</span></p>
+      </td>
+      <td valign="top" class="td109">
+        <p class="p9"><span class="s1">Flutterwave integrated in PWA checkout</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td110">
+        <p class="p9"><span class="s1">Landing pages</span></p>
+      </td>
+      <td valign="top" class="td111">
+        <p class="p9"><span class="s1">5 × Carrd/Webflow pages (1 per title)</span></p>
+      </td>
+      <td valign="top" class="td112">
+        <p class="p9"><span class="s1">Full PWA with content catalog</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td107">
+        <p class="p9"><span class="s1">Producer earnings tracking</span></p>
+      </td>
+      <td valign="top" class="td108">
+        <p class="p9"><span class="s1">Google Sheets (manual + auto-calc)</span></p>
+      </td>
+      <td valign="top" class="td109">
+        <p class="p9"><span class="s1">PostgreSQL database + dashboard UI</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td110">
+        <p class="p9"><span class="s1">DRM / Anti-piracy</span></p>
+      </td>
+      <td valign="top" class="td111">
+        <p class="p9"><span class="s1">Vimeo watermarking + password links</span></p>
+      </td>
+      <td valign="top" class="td112">
+        <p class="p9"><span class="s1">Widevine + FairPlay + forensic watermarks</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td107">
+        <p class="p9"><span class="s1">Live streaming</span></p>
+      </td>
+      <td valign="top" class="td108">
+        <p class="p9"><span class="s1">Not in Phase 0</span></p>
+      </td>
+      <td valign="top" class="td109">
+        <p class="p9"><span class="s1">AWS IVS — Month 4 pilot event</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td110">
+        <p class="p9"><span class="s1">Producer Dashboard</span></p>
+      </td>
+      <td valign="top" class="td111">
+        <p class="p9"><span class="s1">Not in Phase 0</span></p>
+      </td>
+      <td valign="top" class="td112">
+        <p class="p9"><span class="s1">Month 6+ SaaS product</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td107">
+        <p class="p9"><span class="s1">Mobile app</span></p>
+      </td>
+      <td valign="top" class="td108">
+        <p class="p9"><span class="s1">Not in Phase 0</span></p>
+      </td>
+      <td valign="top" class="td109">
+        <p class="p9"><span class="s1">React Native — Month 4–5</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p12"><span class="s1"></span><br></p>
+<p class="p13"><span class="s1"><b>8. USER FLOWS &amp; JOURNEYS</b></span></p>
+<p class="p15"><span class="s1"><b>8.1 Viewer Purchase &amp; Content Access Flow</b></span></p>
+<p class="p19"><span class="s1"><b>Phase 0 (Manual)</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 1: Producer announces title availability on social media (WhatsApp, Instagram, Twitter)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 2: Viewer clicks link to Carrd/Webflow landing page — trailer, synopsis, buy/rent buttons</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 3: Viewer selects rental (₦1,500 / $3.50) or purchase (₦2,500 / $5.00)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 4: Viewer pays via Paystack (Nigeria) or Flutterwave (diaspora)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 5: CTO or CoS receives payment notification → sends password-protected Vimeo link within 10 minutes</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 6: Viewer accesses content. 48-hour rental timer begins from link delivery</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 7: Revenue logged in Google Sheets. Producer 60% share queued for 48-hr settlement</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p19"><span class="s1"><b>Phase 1 (Automated PWA)</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 1: Viewer discovers title on Cinema+ PWA (search, browse, recommendation)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 2: Viewer selects access type: rental, purchase, or family pack</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 3: Account creation/login (email or phone — Nigerian-first UX)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 4: Checkout via Paystack (NGN) or Flutterwave (USD/GBP/EUR)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 5: Payment confirmed → DRM-protected stream unlocked immediately in browser/app</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 6: Viewing session tracked by Mixpanel (completion rate, device, geography)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 7: Revenue auto-split via Paystack Split API → producer receives 60% within 48 hours</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>8.2 Producer Onboarding &amp; Content Licensing Flow</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 1: CEO makes warm outreach to producer (personalised email/call referencing specific pain point)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 2: Producer brief — "30-day paid pilot, 60/40, 48-hour settlement, no upfront cost"</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 3: Entertainment lawyer conducts rights verification (4-question protocol)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 4: Phase 0 Licensing Agreement signed (CEO + producer + entertainment lawyer)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 5: Producer delivers content file (MP4/MOV) + metadata (title, synopsis, trailer, poster)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 6: CTO sets up title landing page + Vimeo hosting + Paystack link</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 7: Producer announces to audience. CoS tracks in producer outreach CRM.</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 8: First transactions received → producer settlement within 48 hours → relationship formalised</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>8.3 Live Event PPV Flow</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 1: CEO closes partnership with event artist/organiser (50/50 rev share agreement)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 2: Event announced with PPV ticket tiers (Standard, Premium, VIP, Group Watch)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 3: Tickets sold via Cinema+ PWA (Paystack/Flutterwave checkout)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 4: AWS IVS stream goes live — viewers access via purchased ticket tier</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 5: BunnyCDN delivers stream optimised for African networks</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 6: DRM + forensic watermarking active per viewer session</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 7: Post-event replay made available as TVOD (65/35 rev share)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 8: Event settlement: artist receives 50% within 48 hours post-event</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>8.4 Royalty Settlement Flow</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 1: Transaction completed — Paystack processes payment</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 2: Paystack Split API automatically routes 60% to producer-registered Paystack account</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 3: Google Sheets tracker (Phase 0) / PostgreSQL (Phase 1) logs transaction</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 4: Revenue confirmation sent to producer within 48 hours</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 5: End of month — Monthly Royalty Statement PDF generated for each producer</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 6: Royalty statement delivered via email (Phase 0) / Producer Dashboard PDF download (Phase 1)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Step 7: Discrepancy resolution: any producer query responded to within 24 hours</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p12"><span class="s1"></span><br></p>
+<p class="p13"><span class="s1"><b>9. PRICING &amp; BUSINESS MODEL</b></span></p>
+<p class="p15"><span class="s1"><b>9.1 TVOD Pricing</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td113">
+        <p class="p18"><span class="s1"><b>Product</b></span></p>
+      </td>
+      <td valign="top" class="td114">
+        <p class="p18"><span class="s1"><b>Nigeria (₦)</b></span></p>
+      </td>
+      <td valign="top" class="td115">
+        <p class="p18"><span class="s1"><b>Diaspora ($)</b></span></p>
+      </td>
+      <td valign="top" class="td60">
+        <p class="p18"><span class="s1"><b>Notes</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td116">
+        <p class="p9"><span class="s1">Rental — 48-hour access</span></p>
+      </td>
+      <td valign="top" class="td117">
+        <p class="p9"><span class="s1">₦1,200 – ₦1,800</span></p>
+      </td>
+      <td valign="top" class="td118">
+        <p class="p9"><span class="s1">$2.50 – $3.50</span></p>
+      </td>
+      <td valign="top" class="td62">
+        <p class="p9"><span class="s1">Phase 0 simplified: ₦1,500 flat</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td119">
+        <p class="p9"><span class="s1">Purchase — permanent / EST</span></p>
+      </td>
+      <td valign="top" class="td120">
+        <p class="p9"><span class="s1">₦2,500 – ₦3,500</span></p>
+      </td>
+      <td valign="top" class="td121">
+        <p class="p9"><span class="s1">$4.50 – $6.00</span></p>
+      </td>
+      <td valign="top" class="td64">
+        <p class="p9"><span class="s1">Phase 0 simplified: ₦2,500 flat</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td116">
+        <p class="p9"><span class="s1">Family Pack — 4 screens, 72hr</span></p>
+      </td>
+      <td valign="top" class="td117">
+        <p class="p9"><span class="s1">₦2,200 – ₦3,000</span></p>
+      </td>
+      <td valign="top" class="td118">
+        <p class="p9"><span class="s1">$4.00 – $5.00</span></p>
+      </td>
+      <td valign="top" class="td62">
+        <p class="p9"><span class="s1">Phase 1+ only (not in Phase 0)</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>9.2 Live Events PPV Pricing</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td65">
+        <p class="p18"><span class="s1"><b>Ticket Tier</b></span></p>
+      </td>
+      <td valign="top" class="td66">
+        <p class="p18"><span class="s1"><b>Nigeria (₦)</b></span></p>
+      </td>
+      <td valign="top" class="td67">
+        <p class="p18"><span class="s1"><b>Diaspora ($)</b></span></p>
+      </td>
+      <td valign="top" class="td122">
+        <p class="p18"><span class="s1"><b>Access</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td69">
+        <p class="p9"><span class="s1">Standard</span></p>
+      </td>
+      <td valign="top" class="td70">
+        <p class="p9"><span class="s1">₦3,000 – ₦3,500</span></p>
+      </td>
+      <td valign="top" class="td71">
+        <p class="p9"><span class="s1">$8 – $9</span></p>
+      </td>
+      <td valign="top" class="td123">
+        <p class="p9"><span class="s1">Single screen, live stream</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td73">
+        <p class="p9"><span class="s1">Premium</span></p>
+      </td>
+      <td valign="top" class="td74">
+        <p class="p9"><span class="s1">₦5,500 – ₦6,500</span></p>
+      </td>
+      <td valign="top" class="td75">
+        <p class="p9"><span class="s1">$15 – $17</span></p>
+      </td>
+      <td valign="top" class="td124">
+        <p class="p9"><span class="s1">Live + 48hr replay access</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td69">
+        <p class="p9"><span class="s1">VIP</span></p>
+      </td>
+      <td valign="top" class="td70">
+        <p class="p9"><span class="s1">₦9,000 – ₦10,000</span></p>
+      </td>
+      <td valign="top" class="td71">
+        <p class="p9"><span class="s1">$25 – $27</span></p>
+      </td>
+      <td valign="top" class="td123">
+        <p class="p9"><span class="s1">Full access + premium extras</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td73">
+        <p class="p9"><span class="s1">Group Watch (6 screens)</span></p>
+      </td>
+      <td valign="top" class="td74">
+        <p class="p9"><span class="s1">₦13,000 – ₦15,000</span></p>
+      </td>
+      <td valign="top" class="td75">
+        <p class="p9"><span class="s1">$35 – $40</span></p>
+      </td>
+      <td valign="top" class="td124">
+        <p class="p9"><span class="s1">6 simultaneous streams</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>9.3 Revenue Share Structure (All Tiers)</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td125">
+        <p class="p18"><span class="s1"><b>Agreement Tier</b></span></p>
+      </td>
+      <td valign="top" class="td66">
+        <p class="p18"><span class="s1"><b>Producer / Partner</b></span></p>
+      </td>
+      <td valign="top" class="td66">
+        <p class="p18"><span class="s1"><b>Cinema+</b></span></p>
+      </td>
+      <td valign="top" class="td126">
+        <p class="p18"><span class="s1"><b>Notes</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td127">
+        <p class="p9"><span class="s1">Standard TVOD</span></p>
+      </td>
+      <td valign="top" class="td70">
+        <p class="p9"><span class="s1">60%</span></p>
+      </td>
+      <td valign="top" class="td70">
+        <p class="p9"><span class="s1">40%</span></p>
+      </td>
+      <td valign="top" class="td128">
+        <p class="p9"><span class="s1">Default Phase 0 + Phase 1 model</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td129">
+        <p class="p9"><span class="s1">Transparent TVOD (with underlying artist declaration)</span></p>
+      </td>
+      <td valign="top" class="td74">
+        <p class="p9"><span class="s1">63%</span></p>
+      </td>
+      <td valign="top" class="td74">
+        <p class="p9"><span class="s1">37%</span></p>
+      </td>
+      <td valign="top" class="td130">
+        <p class="p9"><span class="s1">Extra 3% to producer for declaring artist sub-splits</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td127">
+        <p class="p9"><span class="s1">First-Look Partner (full cast + artist declaration)</span></p>
+      </td>
+      <td valign="top" class="td70">
+        <p class="p9"><span class="s1">63%</span></p>
+      </td>
+      <td valign="top" class="td70">
+        <p class="p9"><span class="s1">32% + 5% cast pool</span></p>
+      </td>
+      <td valign="top" class="td128">
+        <p class="p9"><span class="s1">Premium partnership tier</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td129">
+        <p class="p9"><span class="s1">Live Events PPV</span></p>
+      </td>
+      <td valign="top" class="td74">
+        <p class="p9"><span class="s1">50%</span></p>
+      </td>
+      <td valign="top" class="td74">
+        <p class="p9"><span class="s1">50%</span></p>
+      </td>
+      <td valign="top" class="td130">
+        <p class="p9"><span class="s1">Month 4 pilot event model</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td127">
+        <p class="p9"><span class="s1">Replay TVOD (post-live event)</span></p>
+      </td>
+      <td valign="top" class="td70">
+        <p class="p9"><span class="s1">65%</span></p>
+      </td>
+      <td valign="top" class="td70">
+        <p class="p9"><span class="s1">35%</span></p>
+      </td>
+      <td valign="top" class="td128">
+        <p class="p9"><span class="s1">Post-event replay window</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td129">
+        <p class="p9"><span class="s1">MG + Revenue Share</span></p>
+      </td>
+      <td valign="top" class="td74">
+        <p class="p9"><span class="s1">65% (post-recoup)</span></p>
+      </td>
+      <td valign="top" class="td74">
+        <p class="p9"><span class="s1">35% (post-recoup)</span></p>
+      </td>
+      <td valign="top" class="td130">
+        <p class="p9"><span class="s1">MG of ₦50K–₦150K advances against rev share</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>9.4 Producer Dashboard SaaS Pricing</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td131">
+        <p class="p18"><span class="s1"><b>Tier</b></span></p>
+      </td>
+      <td valign="top" class="td132">
+        <p class="p18"><span class="s1"><b>Price</b></span></p>
+      </td>
+      <td valign="top" class="td133">
+        <p class="p18"><span class="s1"><b>Key Features</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td134">
+        <p class="p9"><span class="s1">Pro</span></p>
+      </td>
+      <td valign="top" class="td135">
+        <p class="p9"><span class="s1">₦50,000 / month recurring</span></p>
+      </td>
+      <td valign="top" class="td136">
+        <p class="p9"><span class="s1">Real-time views, audience demographics, monthly royalty PDF, transaction log</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td137">
+        <p class="p9"><span class="s1">Premium</span></p>
+      </td>
+      <td valign="top" class="td138">
+        <p class="p9"><span class="s1">₦150,000 / month recurring</span></p>
+      </td>
+      <td valign="top" class="td139">
+        <p class="p9"><span class="s1">All Pro + underlying artist sub-splits, custom exports, cross-title analytics, priority support</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>9.5 Phase 0 Cost Structure</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td140">
+        <p class="p18"><span class="s1"><b>Cost Item</b></span></p>
+      </td>
+      <td valign="top" class="td141">
+        <p class="p18"><span class="s1"><b>Monthly Estimate</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td142">
+        <p class="p9"><span class="s1">Carrd / Webflow (5 landing pages)</span></p>
+      </td>
+      <td valign="top" class="td143">
+        <p class="p9"><span class="s1">₦15,000</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td144">
+        <p class="p9"><span class="s1">Vimeo Pro (video hosting)</span></p>
+      </td>
+      <td valign="top" class="td145">
+        <p class="p9"><span class="s1">₦25,000</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td142">
+        <p class="p9"><span class="s1">Paystack transaction fees</span></p>
+      </td>
+      <td valign="top" class="td143">
+        <p class="p9"><span class="s1">~₦80,000 on ₦750K gross</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td144">
+        <p class="p9"><span class="s1">Flutterwave transaction fees</span></p>
+      </td>
+      <td valign="top" class="td145">
+        <p class="p9"><span class="s1">~₦15,000 on diaspora revenue</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td142">
+        <p class="p9"><span class="s1">Google Workspace (3 users)</span></p>
+      </td>
+      <td valign="top" class="td143">
+        <p class="p9"><span class="s1">₦15,000</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td144">
+        <p class="p9"><span class="s1">Notion / Trello (project management)</span></p>
+      </td>
+      <td valign="top" class="td145">
+        <p class="p9"><span class="s1">₦0 – ₦10,000</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td142">
+        <p class="p9"><span class="s1">Legal retainer (entertainment lawyer)</span></p>
+      </td>
+      <td valign="top" class="td143">
+        <p class="p9"><span class="s1">₦50,000 – ₦100,000</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td144">
+        <p class="p9"><span class="s1">WhatsApp Business</span></p>
+      </td>
+      <td valign="top" class="td145">
+        <p class="p9"><span class="s1">₦0</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td142">
+        <p class="p9"><span class="s1">Total monthly burn (Phase 0)</span></p>
+      </td>
+      <td valign="top" class="td143">
+        <p class="p9"><span class="s1">₦200,000 – ₦265,000</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p12"><span class="s1"></span><br></p>
+<p class="p13"><span class="s1"><b>10. COMPETITIVE DIFFERENTIATION</b></span></p>
+<p class="p15"><span class="s1"><b>10.1 Competitive Landscape Overview</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td146">
+        <p class="p18"><span class="s1"><b>Platform</b></span></p>
+      </td>
+      <td valign="top" class="td147">
+        <p class="p18"><span class="s1"><b>Model</b></span></p>
+      </td>
+      <td valign="top" class="td125">
+        <p class="p18"><span class="s1"><b>Relationship to Cinema+</b></span></p>
+      </td>
+      <td valign="top" class="td21">
+        <p class="p18"><span class="s1"><b>Cinema+ Advantage</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td148">
+        <p class="p9"><span class="s1">Circuits.tv</span></p>
+      </td>
+      <td valign="top" class="td149">
+        <p class="p9"><span class="s1">TVOD + virtual cinema</span></p>
+      </td>
+      <td valign="top" class="td127">
+        <p class="p9"><span class="s1">Most direct structural competitor. Launched Dec 2024. 170+ countries. No producer dashboard. No EST. No live events.</span></p>
+      </td>
+      <td valign="top" class="td23">
+        <p class="p9"><span class="s1">Producer dashboard + 48-hr settlement + live events vertical + EST purchase</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td150">
+        <p class="p9"><span class="s1">Filmporte</span></p>
+      </td>
+      <td valign="top" class="td151">
+        <p class="p9"><span class="s1">TVOD ("Shopify for Movies")</span></p>
+      </td>
+      <td valign="top" class="td129">
+        <p class="p9"><span class="s1">Scarcity model. $150 flat fee + 15% rev share. Self-service upload. Raising $250K. Complementary — Filmporte runs premieres, Cinema+ runs catalog.</span></p>
+      </td>
+      <td valign="top" class="td25">
+        <p class="p9"><span class="s1">No upfront fee to producer. Royalty architecture. Live events. Analytics.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td148">
+        <p class="p9"><span class="s1">Kava</span></p>
+      </td>
+      <td valign="top" class="td149">
+        <p class="p9"><span class="s1">SVOD (subscription)</span></p>
+      </td>
+      <td valign="top" class="td127">
+        <p class="p9"><span class="s1">Backed by Inkblot + FilmOne. Controls major Nollywood library. No TVOD, no live events, no dashboard.</span></p>
+      </td>
+      <td valign="top" class="td23">
+        <p class="p9"><span class="s1">TVOD model (pay-per-title vs subscription). Live events. Producer analytics.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td150">
+        <p class="p9"><span class="s1">Netflix Nigeria</span></p>
+      </td>
+      <td valign="top" class="td151">
+        <p class="p9"><span class="s1">SVOD (subscription)</span></p>
+      </td>
+      <td valign="top" class="td129">
+        <p class="p9"><span class="s1">Pulling back from Nollywood commissions. 169,000 subscribers. Titles leaving Netflix = Cinema+ acquisition targets.</span></p>
+      </td>
+      <td valign="top" class="td25">
+        <p class="p9"><span class="s1">Creator economics. Nigerian-first infrastructure. Pays in 48 hours vs Netflix's months.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td148">
+        <p class="p9"><span class="s1">iROKOtv</span></p>
+      </td>
+      <td valign="top" class="td149">
+        <p class="p9"><span class="s1">SVOD (subscription)</span></p>
+      </td>
+      <td valign="top" class="td127">
+        <p class="p9"><span class="s1">Exited domestic Nigeria 2023. SVOD failure. Six root causes — all avoided by Cinema+'s TVOD model.</span></p>
+      </td>
+      <td valign="top" class="td23">
+        <p class="p9"><span class="s1">TVOD eliminates the structural weaknesses that killed iROKOtv.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td150">
+        <p class="p9"><span class="s1">YouTube</span></p>
+      </td>
+      <td valign="top" class="td151">
+        <p class="p9"><span class="s1">Ad-supported / free</span></p>
+      </td>
+      <td valign="top" class="td129">
+        <p class="p9"><span class="s1">2,500+ Nollywood producers upload free. Cents on the dollar. No IP protection. Legal premium alternative.</span></p>
+      </td>
+      <td valign="top" class="td25">
+        <p class="p9"><span class="s1">Premium legal revenue vs cents on the dollar. IP protection. Real analytics.</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>10.2 Cinema+'s Four Uncontested Whitespaces</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Post-cinema TVOD as a dedicated platform — no competitor owns this positioning</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Paid live streaming for African cultural events as a standalone vertical</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Producer analytics dashboard as a B2B SaaS product — zero competitors offer this</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Global content aggregator for African diaspora with diaspora-optimised payment infrastructure</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>10.3 Competitive Positioning Summary</b></span></p>
+<p class="p16"><span class="s1"><i>Cinema+ does not compete on catalog volume. It competes on creator economics depth — the dashboard, the royalty architecture, the 48-hour settlement, and the live events vertical. This positioning is defensible and is what no SVOD competitor can credibly replicate without restructuring their entire business model.</i></span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p12"><span class="s1"></span><br></p>
+<p class="p13"><span class="s1"><b>11. ROADMAP &amp; PHASING</b></span></p>
+<p class="p15"><span class="s1"><b>11.1 Phase 0 — Validation Sprint (Weeks 1–8)</b></span></p>
+<p class="p14"><span class="s1"><b>Scope: No app. No platform. Manual validation of the core thesis.</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td152">
+        <p class="p18"><span class="s1"><b>Milestone</b></span></p>
+      </td>
+      <td valign="top" class="td42">
+        <p class="p18"><span class="s1"><b>Owner</b></span></p>
+      </td>
+      <td valign="top" class="td153">
+        <p class="p18"><span class="s1"><b>Deadline</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td154">
+        <p class="p9"><span class="s1">5 Phase 0 producer targets identified and outreach sent</span></p>
+      </td>
+      <td valign="top" class="td44">
+        <p class="p9"><span class="s1">CEO</span></p>
+      </td>
+      <td valign="top" class="td155">
+        <p class="p9"><span class="s1">Week 1</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td156">
+        <p class="p9"><span class="s1">Paystack business account + integration live</span></p>
+      </td>
+      <td valign="top" class="td46">
+        <p class="p9"><span class="s1">CEO + CTO</span></p>
+      </td>
+      <td valign="top" class="td157">
+        <p class="p9"><span class="s1">Week 1</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td154">
+        <p class="p9"><span class="s1">Vimeo Pro configured for password-protected hosting</span></p>
+      </td>
+      <td valign="top" class="td44">
+        <p class="p9"><span class="s1">CTO</span></p>
+      </td>
+      <td valign="top" class="td155">
+        <p class="p9"><span class="s1">Week 1</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td156">
+        <p class="p9"><span class="s1">5 × Carrd/Webflow title landing pages live</span></p>
+      </td>
+      <td valign="top" class="td46">
+        <p class="p9"><span class="s1">CTO</span></p>
+      </td>
+      <td valign="top" class="td157">
+        <p class="p9"><span class="s1">Week 2</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td154">
+        <p class="p9"><span class="s1">Flutterwave diaspora payment live</span></p>
+      </td>
+      <td valign="top" class="td44">
+        <p class="p9"><span class="s1">CTO</span></p>
+      </td>
+      <td valign="top" class="td155">
+        <p class="p9"><span class="s1">Week 2</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td156">
+        <p class="p9"><span class="s1">Google Sheets producer earnings tracker (auto-calc)</span></p>
+      </td>
+      <td valign="top" class="td46">
+        <p class="p9"><span class="s1">CTO</span></p>
+      </td>
+      <td valign="top" class="td157">
+        <p class="p9"><span class="s1">Week 2</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td154">
+        <p class="p9"><span class="s1">First 3 producer licensing agreements signed</span></p>
+      </td>
+      <td valign="top" class="td44">
+        <p class="p9"><span class="s1">CEO</span></p>
+      </td>
+      <td valign="top" class="td155">
+        <p class="p9"><span class="s1">Week 3</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td156">
+        <p class="p9"><span class="s1">CAC incorporation filed (Cinema+ Ltd)</span></p>
+      </td>
+      <td valign="top" class="td46">
+        <p class="p9"><span class="s1">CEO + CoS</span></p>
+      </td>
+      <td valign="top" class="td157">
+        <p class="p9"><span class="s1">Week 3</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td154">
+        <p class="p9"><span class="s1">5 producers signed, 5 titles live</span></p>
+      </td>
+      <td valign="top" class="td44">
+        <p class="p9"><span class="s1">CEO + CTO</span></p>
+      </td>
+      <td valign="top" class="td155">
+        <p class="p9"><span class="s1">Week 4</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td156">
+        <p class="p9"><span class="s1">AWS S3 account setup for Phase 1 prep</span></p>
+      </td>
+      <td valign="top" class="td46">
+        <p class="p9"><span class="s1">CTO</span></p>
+      </td>
+      <td valign="top" class="td157">
+        <p class="p9"><span class="s1">Week 4</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td154">
+        <p class="p9"><span class="s1">Phase 1 PWA architecture document complete</span></p>
+      </td>
+      <td valign="top" class="td44">
+        <p class="p9"><span class="s1">CTO</span></p>
+      </td>
+      <td valign="top" class="td155">
+        <p class="p9"><span class="s1">Week 6</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td156">
+        <p class="p9"><span class="s1">Phase 1 PWA wireframes complete</span></p>
+      </td>
+      <td valign="top" class="td46">
+        <p class="p9"><span class="s1">CTO</span></p>
+      </td>
+      <td valign="top" class="td157">
+        <p class="p9"><span class="s1">Week 6</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td154">
+        <p class="p9"><span class="s1">Seed investor target list (20 names) complete</span></p>
+      </td>
+      <td valign="top" class="td44">
+        <p class="p9"><span class="s1">CEO</span></p>
+      </td>
+      <td valign="top" class="td155">
+        <p class="p9"><span class="s1">Week 6</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td156">
+        <p class="p9"><span class="s1">500 paying transactions achieved</span></p>
+      </td>
+      <td valign="top" class="td46">
+        <p class="p9"><span class="s1">CEO</span></p>
+      </td>
+      <td valign="top" class="td157">
+        <p class="p9"><span class="s1">Week 8</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td154">
+        <p class="p9"><span class="s1">₦750,000 gross revenue collected</span></p>
+      </td>
+      <td valign="top" class="td44">
+        <p class="p9"><span class="s1">CEO</span></p>
+      </td>
+      <td valign="top" class="td155">
+        <p class="p9"><span class="s1">Week 8</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td156">
+        <p class="p9"><span class="s1">1 live event partner confirmed (Month 4 PPV)</span></p>
+      </td>
+      <td valign="top" class="td46">
+        <p class="p9"><span class="s1">CEO</span></p>
+      </td>
+      <td valign="top" class="td157">
+        <p class="p9"><span class="s1">Week 8</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>11.2 Phase 1 — PWA Launch (Month 2–6)</b></span></p>
+<p class="p14"><span class="s1"><b>Scope: React.js PWA live. 25 titles. Diaspora activation. Back catalog licensing.</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td20">
+        <p class="p18"><span class="s1"><b>Activity</b></span></p>
+      </td>
+      <td valign="top" class="td90">
+        <p class="p18"><span class="s1"><b>Timeline</b></span></p>
+      </td>
+      <td valign="top" class="td158">
+        <p class="p18"><span class="s1"><b>Revenue Target</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p9"><span class="s1">React.js PWA development begins</span></p>
+      </td>
+      <td valign="top" class="td92">
+        <p class="p9"><span class="s1">Month 2</span></p>
+      </td>
+      <td valign="top" class="td159">
+        <p class="p9"><span class="s1">—</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td3">
+        <p class="p9"><span class="s1">Paystack + Flutterwave integrated in PWA checkout</span></p>
+      </td>
+      <td valign="top" class="td94">
+        <p class="p9"><span class="s1">Month 2</span></p>
+      </td>
+      <td valign="top" class="td160">
+        <p class="p9"><span class="s1">—</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p9"><span class="s1">AWS S3 + CloudFront video hosting live</span></p>
+      </td>
+      <td valign="top" class="td92">
+        <p class="p9"><span class="s1">Month 2–3</span></p>
+      </td>
+      <td valign="top" class="td159">
+        <p class="p9"><span class="s1">—</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td3">
+        <p class="p9"><span class="s1">PWA launched with first 25 titles</span></p>
+      </td>
+      <td valign="top" class="td94">
+        <p class="p9"><span class="s1">Month 3</span></p>
+      </td>
+      <td valign="top" class="td160">
+        <p class="p9"><span class="s1">₦15M–₦25M cumulative</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p9"><span class="s1">BunnyCDN Africa-optimised CDN deployed</span></p>
+      </td>
+      <td valign="top" class="td92">
+        <p class="p9"><span class="s1">Month 3</span></p>
+      </td>
+      <td valign="top" class="td159">
+        <p class="p9"><span class="s1">—</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td3">
+        <p class="p9"><span class="s1">DRM (Widevine + FairPlay) implemented</span></p>
+      </td>
+      <td valign="top" class="td94">
+        <p class="p9"><span class="s1">Month 3–4</span></p>
+      </td>
+      <td valign="top" class="td160">
+        <p class="p9"><span class="s1">—</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p9"><span class="s1">React Native iOS + Android apps in development</span></p>
+      </td>
+      <td valign="top" class="td92">
+        <p class="p9"><span class="s1">Month 4–5</span></p>
+      </td>
+      <td valign="top" class="td159">
+        <p class="p9"><span class="s1">—</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td3">
+        <p class="p9"><span class="s1">First PPV Live Event pilot (comedy / music)</span></p>
+      </td>
+      <td valign="top" class="td94">
+        <p class="p9"><span class="s1">Month 4</span></p>
+      </td>
+      <td valign="top" class="td160">
+        <p class="p9"><span class="s1">₦30M–₦60M per event</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p9"><span class="s1">Back catalog licensing campaign (Phase 2 titles)</span></p>
+      </td>
+      <td valign="top" class="td92">
+        <p class="p9"><span class="s1">Month 4–6</span></p>
+      </td>
+      <td valign="top" class="td159">
+        <p class="p9"><span class="s1">—</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td3">
+        <p class="p9"><span class="s1">Mobile apps launched (iOS + Android)</span></p>
+      </td>
+      <td valign="top" class="td94">
+        <p class="p9"><span class="s1">Month 5</span></p>
+      </td>
+      <td valign="top" class="td160">
+        <p class="p9"><span class="s1">—</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>11.3 Phase 2 — Scale (Month 6+)</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Producer Dashboard Pro (₦50K/month) + Premium (₦150K/month) launched — Month 6</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Cinema+ World vertical — global content (Bollywood, Hollywood indie, K-drama) — Year 2</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">CinePost Production Rider — standard cast residuals addendum — Phase 2</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Cinema+ Wrapped — annual creator earnings report — December annually</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Seed Round target: ₦450M–₦600M raise at Month 8–12 (₦100M GMV traction required)</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>11.4 The ₦100M Revenue Path</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td161">
+        <p class="p18"><span class="s1"><b>Revenue Pillar</b></span></p>
+      </td>
+      <td valign="top" class="td147">
+        <p class="p18"><span class="s1"><b>Target</b></span></p>
+      </td>
+      <td valign="top" class="td56">
+        <p class="p18"><span class="s1"><b>Timeline</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td162">
+        <p class="p9"><span class="s1">TVOD Catalog (Phase 0–1)</span></p>
+      </td>
+      <td valign="top" class="td149">
+        <p class="p9"><span class="s1">₦24M – ₦35M</span></p>
+      </td>
+      <td valign="top" class="td57">
+        <p class="p9"><span class="s1">Month 1–10</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td163">
+        <p class="p9"><span class="s1">Live Events PPV (3 events)</span></p>
+      </td>
+      <td valign="top" class="td151">
+        <p class="p9"><span class="s1">₦45M – ₦90M</span></p>
+      </td>
+      <td valign="top" class="td58">
+        <p class="p9"><span class="s1">Month 4–12</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td162">
+        <p class="p9"><span class="s1">Producer Dashboard SaaS</span></p>
+      </td>
+      <td valign="top" class="td149">
+        <p class="p9"><span class="s1">₦6M – ₦15M</span></p>
+      </td>
+      <td valign="top" class="td57">
+        <p class="p9"><span class="s1">Month 6–14</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td163">
+        <p class="p9"><span class="s1">Conservative Total</span></p>
+      </td>
+      <td valign="top" class="td151">
+        <p class="p9"><span class="s1">₦75M – ₦140M</span></p>
+      </td>
+      <td valign="top" class="td58">
+        <p class="p9"><span class="s1">10–14 months from PWA launch</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p16"><span class="s1"><i>Key Insight: Live Events Are the Rocket Fuel. Catalog TVOD is the foundation — steady, compounding, trust-building. A single well-executed PPV event (target: 10,000 viewers) can move the cumulative total by ₦30M in one night. The NOTL Commemoration Edition with Opa Williams is Cinema+'s highest-potential early live event. Closing that partnership before Month 4 is a strategic CEO priority.</i></span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p12"><span class="s1"></span><br></p>
+<p class="p13"><span class="s1"><b>12. ASSUMPTIONS, DEPENDENCIES &amp; RISKS</b></span></p>
+<p class="p15"><span class="s1"><b>12.1 Key Assumptions</b></span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Exchange rate: ₦1,500 = $1 USD is stable for projection purposes across Phase 0 and Phase 1</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Nigerian audiences will pay ₦1,200–₦1,800 for legal access to post-cinema Nollywood content</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Diaspora audiences will pay $3.50–$5.00 per title with Flutterwave USD/GBP/EUR processing</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Producers will license content on 60/40 revenue share without upfront payment when currently earning ₦0 from digital</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Paystack Split API enables automated 48-hour settlement without manual intervention at Phase 1 scale</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">A single PPV live event can reach 10,000+ paying viewers at Phase 1 (Circuits.tv and HHN TV are proxy evidence)</span></p>
+<p class="p17"><span class="s2">• </span><span class="s1">Cinema+ Ltd can be incorporated with the CAC within Weeks 2–3 with a registered agent</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>12.2 Technical &amp; Operational Dependencies</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td105">
+        <p class="p18"><span class="s1"><b>Dependency</b></span></p>
+      </td>
+      <td valign="top" class="td164">
+        <p class="p18"><span class="s1"><b>Risk Level</b></span></p>
+      </td>
+      <td valign="top" class="td133">
+        <p class="p18"><span class="s1"><b>Mitigation</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td108">
+        <p class="p9"><span class="s1">Paystack Split API availability and uptime</span></p>
+      </td>
+      <td valign="top" class="td165">
+        <p class="p9"><span class="s1">High</span></p>
+      </td>
+      <td valign="top" class="td136">
+        <p class="p9"><span class="s1">Backup Paystack account. Manual settlement fallback. &lt; 3% failure rate target.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td111">
+        <p class="p9"><span class="s1">Flutterwave diaspora payment processing</span></p>
+      </td>
+      <td valign="top" class="td166">
+        <p class="p9"><span class="s1">Medium</span></p>
+      </td>
+      <td valign="top" class="td139">
+        <p class="p9"><span class="s1">Paystack diaspora cards as backup. WhatsApp manual resolution.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td108">
+        <p class="p9"><span class="s1">Vimeo Pro password-protected hosting (Phase 0)</span></p>
+      </td>
+      <td valign="top" class="td165">
+        <p class="p9"><span class="s1">Medium</span></p>
+      </td>
+      <td valign="top" class="td136">
+        <p class="p9"><span class="s1">Backup Vimeo links. Alternative: Google Drive private link.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td111">
+        <p class="p9"><span class="s1">AWS S3 + CloudFront video delivery (Phase 1)</span></p>
+      </td>
+      <td valign="top" class="td166">
+        <p class="p9"><span class="s1">Medium</span></p>
+      </td>
+      <td valign="top" class="td139">
+        <p class="p9"><span class="s1">BunnyCDN as CDN backup. Content buffering strategy for low-bandwidth markets.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td108">
+        <p class="p9"><span class="s1">AWS IVS live streaming reliability (Phase 1)</span></p>
+      </td>
+      <td valign="top" class="td165">
+        <p class="p9"><span class="s1">High</span></p>
+      </td>
+      <td valign="top" class="td136">
+        <p class="p9"><span class="s1">Pre-event stream tests. Backup ingest endpoints. WhatsApp support during events.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td111">
+        <p class="p9"><span class="s1">Entertainment lawyer engagement</span></p>
+      </td>
+      <td valign="top" class="td166">
+        <p class="p9"><span class="s1">Medium</span></p>
+      </td>
+      <td valign="top" class="td139">
+        <p class="p9"><span class="s1">Week 2 deadline. Without legal, no producer agreements can be signed.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td108">
+        <p class="p9"><span class="s1">CAC incorporation timeline</span></p>
+      </td>
+      <td valign="top" class="td165">
+        <p class="p9"><span class="s1">Medium</span></p>
+      </td>
+      <td valign="top" class="td136">
+        <p class="p9"><span class="s1">Registered agent engaged Week 1. CoS tracks progress daily.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td111">
+        <p class="p9"><span class="s1">NFVCB regulatory response</span></p>
+      </td>
+      <td valign="top" class="td166">
+        <p class="p9"><span class="s1">Medium</span></p>
+      </td>
+      <td valign="top" class="td139">
+        <p class="p9"><span class="s1">Filed Week 1. Follow-up protocol in place. Lawyer briefed on response handling.</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>12.3 Product Risks &amp; Mitigations</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td167">
+        <p class="p18"><span class="s1"><b>Risk</b></span></p>
+      </td>
+      <td valign="top" class="td168">
+        <p class="p18"><span class="s1"><b>Mitigation</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td169">
+        <p class="p9"><span class="s1">Producers refuse Phase 0 — no upfront cash</span></p>
+      </td>
+      <td valign="top" class="td170">
+        <p class="p9"><span class="s1">Lead with value: 48-hr settlement, real-time data, diaspora reach. Comparison is Cinema+ vs. ₦0 and piracy — not Cinema+ vs Netflix.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td171">
+        <p class="p9"><span class="s1">Low viewer conversion — Nigerians won't pay</span></p>
+      </td>
+      <td valign="top" class="td172">
+        <p class="p9"><span class="s1">Phase 0 validation exists to test this. Circuits.tv and HHN TV prove willingness to pay. Diaspora pays at dollar rates with less resistance.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td169">
+        <p class="p9"><span class="s1">Piracy of Phase 0 content</span></p>
+      </td>
+      <td valign="top" class="td170">
+        <p class="p9"><span class="s1">Password-protected Vimeo + time-limited access + Vimeo watermarks. Phase 0 piracy risk is acceptable at zero infrastructure cost. Phase 1 adds DRM.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td171">
+        <p class="p9"><span class="s1">Technical failure during Phase 0</span></p>
+      </td>
+      <td valign="top" class="td172">
+        <p class="p9"><span class="s1">CTO owns redundancy: backup Vimeo links, backup Paystack account, WhatsApp customer support. Manual resolution for any delivery failure within 2 hours.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td169">
+        <p class="p9"><span class="s1">Circuits.tv / Filmporte competitive pressure</span></p>
+      </td>
+      <td valign="top" class="td170">
+        <p class="p9"><span class="s1">Cinema+ differentiates on creator economics depth: dashboard, royalty architecture, 48-hr settlement, live events vertical. Not a catalog volume race.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td171">
+        <p class="p9"><span class="s1">Seed funding not raised</span></p>
+      </td>
+      <td valign="top" class="td172">
+        <p class="p9"><span class="s1">Cinema+ break-even is Month 8–9. Bootstrap to profitability is viable. Phase 0 + Phase 1 revenue can sustain the platform without institutional capital.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td169">
+        <p class="p9"><span class="s1">Rights holder dispute</span></p>
+      </td>
+      <td valign="top" class="td170">
+        <p class="p9"><span class="s1">Entertainment lawyer reviews every licensing agreement. Indemnification clause in all producer contracts. Rights verification before any approach.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td171">
+        <p class="p9"><span class="s1">Key person risk</span></p>
+      </td>
+      <td valign="top" class="td172">
+        <p class="p9"><span class="s1">Three-person founding team distributes critical knowledge. Co-Founders Agreement documents domain authority. Chief of Staff holds institutional knowledge across all workstreams.</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p12"><span class="s1"></span><br></p>
+<p class="p13"><span class="s1"><b>13. APPENDIX</b></span></p>
+<p class="p15"><span class="s1"><b>13.1 Glossary of Terms</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td173">
+        <p class="p18"><span class="s1"><b>Term</b></span></p>
+      </td>
+      <td valign="top" class="td174">
+        <p class="p18"><span class="s1"><b>Definition</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td175">
+        <p class="p9"><span class="s1">TVOD</span></p>
+      </td>
+      <td valign="top" class="td176">
+        <p class="p9"><span class="s1">Transactional Video-on-Demand. Pay-per-title model (rental or purchase). Contrasts with SVOD (subscription).</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td177">
+        <p class="p9"><span class="s1">SVOD</span></p>
+      </td>
+      <td valign="top" class="td178">
+        <p class="p9"><span class="s1">Subscription Video-on-Demand. Monthly/annual flat fee for unlimited content access (Netflix, iROKOtv model).</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td175">
+        <p class="p9"><span class="s1">PPV</span></p>
+      </td>
+      <td valign="top" class="td176">
+        <p class="p9"><span class="s1">Pay-Per-View. Single-event purchase — live or recorded. Cinema+'s live events vertical model.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td177">
+        <p class="p9"><span class="s1">EST</span></p>
+      </td>
+      <td valign="top" class="td178">
+        <p class="p9"><span class="s1">Electronic Sell-Through. Permanent digital purchase of a title. Equivalent to "buying" a film digitally.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td175">
+        <p class="p9"><span class="s1">DRM</span></p>
+      </td>
+      <td valign="top" class="td176">
+        <p class="p9"><span class="s1">Digital Rights Management. Encryption technology preventing unauthorised copying or sharing of content.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td177">
+        <p class="p9"><span class="s1">PWA</span></p>
+      </td>
+      <td valign="top" class="td178">
+        <p class="p9"><span class="s1">Progressive Web App. A web application that behaves like a native mobile app — installable, offline-capable.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td175">
+        <p class="p9"><span class="s1">MG</span></p>
+      </td>
+      <td valign="top" class="td176">
+        <p class="p9"><span class="s1">Minimum Guarantee. An advance payment against future revenue share. Recouped before rev share begins.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td177">
+        <p class="p9"><span class="s1">NFVCB</span></p>
+      </td>
+      <td valign="top" class="td178">
+        <p class="p9"><span class="s1">National Film and Video Censors Board. Nigerian regulatory body for all film and video content.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td175">
+        <p class="p9"><span class="s1">CAC</span></p>
+      </td>
+      <td valign="top" class="td176">
+        <p class="p9"><span class="s1">Corporate Affairs Commission. Nigerian government body for company registration and incorporation.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td177">
+        <p class="p9"><span class="s1">AWS IVS</span></p>
+      </td>
+      <td valign="top" class="td178">
+        <p class="p9"><span class="s1">Amazon Web Services Interactive Video Service. Managed live streaming infrastructure.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td175">
+        <p class="p9"><span class="s1">AWS S3</span></p>
+      </td>
+      <td valign="top" class="td176">
+        <p class="p9"><span class="s1">Amazon Simple Storage Service. Cloud object storage for video files.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td177">
+        <p class="p9"><span class="s1">CloudFront</span></p>
+      </td>
+      <td valign="top" class="td178">
+        <p class="p9"><span class="s1">AWS Content Delivery Network (CDN) — distributes video globally from edge nodes.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td175">
+        <p class="p9"><span class="s1">BunnyCDN</span></p>
+      </td>
+      <td valign="top" class="td176">
+        <p class="p9"><span class="s1">CDN provider with Africa-optimised edge nodes — primary CDN for Cinema+ Phase 1.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td177">
+        <p class="p9"><span class="s1">Widevine</span></p>
+      </td>
+      <td valign="top" class="td178">
+        <p class="p9"><span class="s1">Google's DRM system — used on Android devices and Chrome browser.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td175">
+        <p class="p9"><span class="s1">FairPlay</span></p>
+      </td>
+      <td valign="top" class="td176">
+        <p class="p9"><span class="s1">Apple's DRM system — used on iOS devices and Safari browser.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td177">
+        <p class="p9"><span class="s1">Forensic Watermarking</span></p>
+      </td>
+      <td valign="top" class="td178">
+        <p class="p9"><span class="s1">Invisible, per-stream identifier embedded in video to trace pirated copies back to the source viewer.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td175">
+        <p class="p9"><span class="s1">YC</span></p>
+      </td>
+      <td valign="top" class="td176">
+        <p class="p9"><span class="s1">Y Combinator — Silicon Valley startup accelerator. Cinema+ targets YC W2027 application.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td177">
+        <p class="p9"><span class="s1">NOTL</span></p>
+      </td>
+      <td valign="top" class="td178">
+        <p class="p9"><span class="s1">Nite of a Thousand Laughs — Nigeria's premier comedy event, organised by Dr. Opa Williams.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td175">
+        <p class="p9"><span class="s1">CoS</span></p>
+      </td>
+      <td valign="top" class="td176">
+        <p class="p9"><span class="s1">Chief of Staff — Ms. Hannah Ogungbemi, Cinema+ founding team member.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td177">
+        <p class="p9"><span class="s1">CTO</span></p>
+      </td>
+      <td valign="top" class="td178">
+        <p class="p9"><span class="s1">Chief Technology Officer — Engr. Adedeji Adeleke, Cinema+ founding team member.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td175">
+        <p class="p9"><span class="s1">CEO</span></p>
+      </td>
+      <td valign="top" class="td176">
+        <p class="p9"><span class="s1">Chief Executive Officer — Temitope Ishola, Cinema+ founding team member.</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>13.2 Priority Phase 0 Producer Targets</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td179">
+        <p class="p18"><span class="s1"><b>Producer / Film</b></span></p>
+      </td>
+      <td valign="top" class="td180">
+        <p class="p18"><span class="s1"><b>Studio</b></span></p>
+      </td>
+      <td valign="top" class="td181">
+        <p class="p18"><span class="s1"><b>Outreach Status</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td182">
+        <p class="p9"><span class="s1">Niyi Akinmolayan / Colours of Fire</span></p>
+      </td>
+      <td valign="top" class="td183">
+        <p class="p9"><span class="s1">Anthill Studios</span></p>
+      </td>
+      <td valign="top" class="td184">
+        <p class="p9"><span class="s1">Personalised email drafted — references December 2025 cinema operator dispute</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td185">
+        <p class="p9"><span class="s1">Toyin Abraham / Oversabi Aunty</span></p>
+      </td>
+      <td valign="top" class="td186">
+        <p class="p9"><span class="s1">—</span></p>
+      </td>
+      <td valign="top" class="td187">
+        <p class="p9"><span class="s1">Personalised email drafted — references December 26 Instagram Live complaint</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td182">
+        <p class="p9"><span class="s1">Ini Edo / A Very Dirty Christmas</span></p>
+      </td>
+      <td valign="top" class="td183">
+        <p class="p9"><span class="s1">—</span></p>
+      </td>
+      <td valign="top" class="td184">
+        <p class="p9"><span class="s1">Personalised email drafted — quotes her public statement on intentional frustration</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td185">
+        <p class="p9"><span class="s1">Two additional producers (TBC)</span></p>
+      </td>
+      <td valign="top" class="td186">
+        <p class="p9"><span class="s1">—</span></p>
+      </td>
+      <td valign="top" class="td187">
+        <p class="p9"><span class="s1">To be identified via FilmJoint network and entertainment lawyer introductions</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>13.3 Priority Historical Catalog Targets (Back Catalog Licensing)</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td188">
+        <p class="p18"><span class="s1"><b>Title</b></span></p>
+      </td>
+      <td valign="top" class="td189">
+        <p class="p18"><span class="s1"><b>Rights Holder</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td190">
+        <p class="p9"><span class="s1">Osuofia in London (1 &amp; 2)</span></p>
+      </td>
+      <td valign="top" class="td191">
+        <p class="p9"><span class="s1">Kingsley Ogoro Productions</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td192">
+        <p class="p9"><span class="s1">Aki na Ukwa / Aki &amp; Pawpaw series</span></p>
+      </td>
+      <td valign="top" class="td193">
+        <p class="p9"><span class="s1">Nek / Amaco Entertainment (verify)</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td190">
+        <p class="p9"><span class="s1">Living in Bondage (original)</span></p>
+      </td>
+      <td valign="top" class="td191">
+        <p class="p9"><span class="s1">NEK Video Links</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td192">
+        <p class="p9"><span class="s1">Glamour Girls</span></p>
+      </td>
+      <td valign="top" class="td193">
+        <p class="p9"><span class="s1">Afro-International Films</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td190">
+        <p class="p9"><span class="s1">The Wedding Party</span></p>
+      </td>
+      <td valign="top" class="td191">
+        <p class="p9"><span class="s1">EbonyLife Films (Mo Abudu)</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td192">
+        <p class="p9"><span class="s1">Omo Ghetto</span></p>
+      </td>
+      <td valign="top" class="td193">
+        <p class="p9"><span class="s1">Funke Akindele</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p15"><span class="s1"><b>13.4 Founding Team Reference</b></span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td194">
+        <p class="p18"><span class="s1"><b>Name</b></span></p>
+      </td>
+      <td valign="top" class="td195">
+        <p class="p18"><span class="s1"><b>Title</b></span></p>
+      </td>
+      <td valign="top" class="td181">
+        <p class="p18"><span class="s1"><b>Domain</b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td196">
+        <p class="p9"><span class="s1">Temitope Ishola</span></p>
+      </td>
+      <td valign="top" class="td197">
+        <p class="p9"><span class="s1">Chief Executive Officer</span></p>
+      </td>
+      <td valign="top" class="td184">
+        <p class="p9"><span class="s1">Strategy · Commercial · Producer Relations · Fundraising · Legal/Regulatory</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td198">
+        <p class="p9"><span class="s1">Engr. Adedeji Adeleke</span></p>
+      </td>
+      <td valign="top" class="td199">
+        <p class="p9"><span class="s1">Chief Technology Officer</span></p>
+      </td>
+      <td valign="top" class="td187">
+        <p class="p9"><span class="s1">Product · Engineering · Infrastructure · DRM · Technical Partnerships</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td196">
+        <p class="p9"><span class="s1">Ms. Hannah Ogungbemi</span></p>
+      </td>
+      <td valign="top" class="td197">
+        <p class="p9"><span class="s1">Chief of Staff</span></p>
+      </td>
+      <td valign="top" class="td184">
+        <p class="p9"><span class="s1">Operations · Coordination · Intelligence · HR Foundation</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p20"><span class="s1"><b>CINEMA+ LTD  —  PRODUCT REQUIREMENTS SPECIFICATION  —  MARCH 2026</b></span></p>
+<p class="p11"><span class="s1">contact@cinemaplus.ng  |  www.cinemaplus.ng</span></p>
+<p class="p21"><span class="s1">Cinema+ Ltd  |  contact@cinemaplus.ng  |  www.cinemaplus.ng</span><span class="s2"><span class="Apple-converted-space"> </span></span></p>
+</body>
+</html>
